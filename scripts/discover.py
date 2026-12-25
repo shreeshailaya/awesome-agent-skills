@@ -18,7 +18,10 @@ import os
 import re
 import subprocess
 import sys
+import threading
 import time
+import urllib.parse
+from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -94,6 +97,7 @@ def main():
     ap.add_argument("--min-stars", type=int, default=20, help="minimum repository stars (default: 20)")
     ap.add_argument("--max-repos", type=int, default=150, help="maximum repositories to inspect (default: 150)")
     ap.add_argument("--max-skills-per-repo", type=int, default=15, help="cap candidates per repository (default: 15)")
+    ap.add_argument("--workers", type=int, default=6, help="parallel GitHub requests (default: 6)")
     ap.add_argument("--out", default="candidates.md", help="markdown report path (a .json file with the same name is written too)")
     args = ap.parse_args()
     dt.date.fromisoformat(args.since)
@@ -113,52 +117,66 @@ def main():
     ranked = ranked[: args.max_repos]
     print(f"Inspecting {len(ranked)} repositories created or pushed since {args.since}", file=sys.stderr)
 
-    candidates = []
-    for r in ranked:
+    known_names = {(s["repo"].lower(), s["name"].lower()) for s in index["skills"]}
+    lock = threading.Lock()
+    done = [0]
+
+    def inspect(r):
         full = r["full_name"]
         branch = r.get("default_branch") or "main"
+        out = []
         tree = gh_json([f"repos/{full}/git/trees/{branch}?recursive=1"])
-        if not tree:
-            continue
-        paths = [t["path"] for t in tree.get("tree", [])
-                 if t["type"] == "blob" and (t["path"] == "SKILL.md" or t["path"].endswith("/SKILL.md"))]
-        paths = [p for p in paths if not JUNK_PATH.search(p) and (full.lower(), p) not in known_paths]
-        if not paths:
-            continue
-        if len(paths) > 300 or SKIP_NAME.search(full.split("/")[1]):
-            candidates.append({
-                "repo": full, "path": None, "name": None, "stars": r["stargazers_count"],
-                "repo_created": r["created_at"][:10], "skill_count_in_repo": len(paths),
-                "description": f"Large collection or list with {len(paths)} uncataloged SKILL.md files; review manually.",
-                "url": r["html_url"], "known_repo": full.lower() in known_repos,
-            })
-            continue
-        seen_names = set()
-        kept = 0
-        for p in sorted(paths, key=lambda p: (p.count("/"), len(p))):
-            if kept >= args.max_skills_per_repo:
-                break
-            blob = gh_json([f"repos/{full}/contents/{p}?ref={branch}"])
-            if not blob or "content" not in blob:
-                continue
-            try:
-                text = base64.b64decode(blob["content"]).decode("utf-8", "replace")
-            except Exception:
-                continue
-            fm = frontmatter(text)
-            name, desc = fm.get("name", ""), fm.get("description", "")
-            if not name or not desc or name.lower() in seen_names:
-                continue
-            seen_names.add(name.lower())
-            kept += 1
-            folder = p[: -len("SKILL.md")].rstrip("/")
-            candidates.append({
-                "repo": full, "path": p, "name": name, "stars": r["stargazers_count"],
-                "repo_created": r["created_at"][:10],
-                "description": " ".join(desc.split())[:300],
-                "url": f"https://github.com/{full}/tree/{branch}/{folder}" if folder else f"https://github.com/{full}",
-                "known_repo": full.lower() in known_repos,
-            })
+        if tree:
+            paths = [t["path"] for t in tree.get("tree", [])
+                     if t["type"] == "blob" and (t["path"] == "SKILL.md" or t["path"].endswith("/SKILL.md"))]
+            paths = [p for p in paths if not JUNK_PATH.search(p) and (full.lower(), p) not in known_paths]
+            if paths and (len(paths) > 300 or SKIP_NAME.search(full.split("/")[1])):
+                out.append({
+                    "repo": full, "path": None, "name": None, "stars": r["stargazers_count"],
+                    "repo_created": r["created_at"][:10], "skill_count_in_repo": len(paths),
+                    "description": f"Large collection or list with {len(paths)} uncataloged SKILL.md files; review manually.",
+                    "url": r["html_url"], "known_repo": full.lower() in known_repos, "note": "collection",
+                })
+            elif paths:
+                seen_names = set()
+                kept = 0
+                for p in sorted(paths, key=lambda p: (p.count("/"), len(p))):
+                    if kept >= args.max_skills_per_repo:
+                        break
+                    blob = gh_json([f"repos/{full}/contents/{urllib.parse.quote(p)}?ref={branch}"])
+                    if not blob or "content" not in blob:
+                        continue
+                    try:
+                        text = base64.b64decode(blob["content"]).decode("utf-8", "replace")
+                    except Exception:
+                        continue
+                    fm = frontmatter(text)
+                    name, desc = fm.get("name", ""), fm.get("description", "")
+                    if not name or not desc or name.lower() in seen_names:
+                        continue
+                    seen_names.add(name.lower())
+                    # Same skill bundled again for another agent (e.g. .pi/, .dsh/, cli/assets/).
+                    if (full.lower(), name.lower()) in known_names:
+                        continue
+                    kept += 1
+                    folder = p[: -len("SKILL.md")].rstrip("/")
+                    out.append({
+                        "repo": full, "path": p, "name": name, "stars": r["stargazers_count"],
+                        "repo_created": r["created_at"][:10],
+                        "description": " ".join(desc.split())[:300],
+                        "url": f"https://github.com/{full}/tree/{branch}/{folder}" if folder else f"https://github.com/{full}/blob/{branch}/SKILL.md",
+                        "known_repo": full.lower() in known_repos,
+                        "note": "new skill in listed repo" if full.lower() in known_repos else "",
+                    })
+        with lock:
+            done[0] += 1
+            print(f"  [{done[0]}/{len(ranked)}] {full}: {len(out)} candidate(s)", file=sys.stderr)
+        return out
+
+    candidates = []
+    with ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
+        for out in pool.map(inspect, ranked):
+            candidates.extend(out)
 
     candidates.sort(key=lambda c: -c["stars"])
     out = args.out
@@ -171,13 +189,13 @@ def main():
         "",
         f"{len(candidates)} candidates. Review each one, then add accepted entries to skills.json and run the README generator.",
         "",
-        "| Skill | Description | Source | Stars | Repo created | New repo |",
-        "| --- | --- | --- | ---: | --- | :---: |",
+        "| Skill | Description | Source | Stars | Repo created | New repo | Note |",
+        "| --- | --- | --- | ---: | --- | :---: | --- |",
     ]
     for c in candidates:
         label = c["name"] or "(collection)"
         desc = c["description"].replace("|", "\\|")
-        lines.append(f"| [{label}]({c['url']}) | {desc} | {c['repo']} | {c['stars']} | {c['repo_created']} | {'no' if c['known_repo'] else 'yes'} |")
+        lines.append(f"| [{label}]({c['url']}) | {desc} | {c['repo']} | {c['stars']} | {c['repo_created']} | {'no' if c['known_repo'] else 'yes'} | {c.get('note', '')} |")
     with open(base + ".md", "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
     print(f"Wrote {base}.md and {base}.json with {len(candidates)} candidates")

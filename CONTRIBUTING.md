@@ -56,7 +56,9 @@ python3 scripts/discover.py --since 2026-12-18
 python3 scripts/discover.py --since 2026-12-18 --min-stars 50 --out candidates.md
 ```
 
-If `--since` is omitted, it looks back 7 days. Review `candidates.md`, add the good ones to `skills.json` with today's date in `added`, then regenerate the README.
+If `--since` is omitted, it looks back 7 days. The report marks skills found in repositories that are already listed (`new skill in listed repo`) and large collections that need a manual look. Copies of an already listed skill that a repository bundles again for another agent are skipped. A full run inspects up to 150 repositories and can take 20–30 minutes.
+
+Review `candidates.md`, add the good ones to `skills.json` with today's date in `added`, then regenerate the README.
 
 ## Regenerate the README
 
