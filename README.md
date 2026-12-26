@@ -1,13 +1,13 @@
 # Awesome Agent Skills
 
-[![Skills](https://img.shields.io/badge/skills-453-blue)](skills.json)
-[![Last updated](https://img.shields.io/badge/last%20updated-2026-12-25-green)](skills.json)
+[![Skills](https://img.shields.io/badge/skills-454-blue)](skills.json)
+[![Last updated](https://img.shields.io/badge/last%20updated-2026-12-27-green)](skills.json)
 [![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 [![Validate](https://github.com/shreeshailaya/awesome-agent-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/shreeshailaya/awesome-agent-skills/actions/workflows/validate.yml)
 
-> A curated directory of the best **AI agent skills** — the `SKILL.md` format — for **Claude Code**, **OpenAI Codex**, **Cursor**, **Gemini CLI**, **GitHub Copilot**, OpenCode and other coding agents. 453 skills from 119 repositories, sorted into 16 categories, with a machine-readable index ([skills.json](skills.json)) and a built-in skill ([SKILL.md](SKILL.md)) that lets an AI find the right skill for a task.
+> A curated directory of the best **AI agent skills** — the `SKILL.md` format — for **Claude Code**, **OpenAI Codex**, **Cursor**, **Gemini CLI**, **GitHub Copilot**, OpenCode and other coding agents. 454 skills from 120 repositories, sorted into 16 categories, with a machine-readable index ([skills.json](skills.json)) and a built-in skill ([SKILL.md](SKILL.md)) that lets an AI find the right skill for a task.
 
-**453 skills** · **119 source repositories** · **220 official** / **233 community** · Last updated **2026-12-25**
+**454 skills** · **120 source repositories** · **221 official** / **233 community** · Last updated **2026-12-27**
 
 ## What are agent skills?
 
@@ -49,7 +49,7 @@ curl -fsSL https://raw.githubusercontent.com/shreeshailaya/awesome-agent-skills/
 - [Recently added](#recently-added)
 - [Frontend & Design](#frontend--design) (75)
 - [Productivity & Writing](#productivity--writing) (61)
-- [Media (Video, Image & Audio)](#media-video-image--audio) (38)
+- [Media (Video, Image & Audio)](#media-video-image--audio) (39)
 - [Meta: Skills & Agent Workflows](#meta-skills--agent-workflows) (32)
 - [DevOps & Cloud](#devops--cloud) (27)
 - [AI/ML & LLM Engineering](#aiml--llm-engineering) (26)
@@ -70,21 +70,7 @@ Legend: ✅ **Official** means the skill is published by the organization or ven
 
 ## Recently added
 
-Skills from repositories created in the 90 days before 2026-12-25:
-
-| Skill | Description | Source | Repo created |
-| --- | --- | --- | --- |
-| [explainer-video](https://github.com/doorlessai/explainer-video/tree/main/skills/explainer-video) | Replicate the visual styles of 100+ iconic YouTube 3D & animation channels including Vox, Kurzgesagt, Fern, 3Blue1Brown, Johnny Harris, LEMMiNO, Branch Education, OverSimplified, TED-Ed, Hoog and MetaBallStudios in pure… | [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | 2026-12-06 |
-| [improve-ui](https://github.com/ibelick/skills/tree/main/skills/improve-ui) | Audit an existing product surface against its own design evidence, identify verified UI problems, and write self-contained implementation plans for another agent. Strictly read-only on product source. | [ibelick/skills](https://github.com/ibelick/skills) | 2026-11-30 |
-| [fixing-accessibility](https://github.com/ibelick/skills/tree/main/skills/fixing-accessibility) | Audit and fix HTML accessibility issues including ARIA labels, keyboard navigation, focus management, color contrast, and form errors. Use when adding interactive controls, forms, dialogs, or reviewing WCAG compliance. | [ibelick/skills](https://github.com/ibelick/skills) | 2026-11-30 |
-| [create-design-md](https://github.com/ibelick/skills/tree/main/skills/create-design-md) | Create or update a DESIGN.md from an existing product repository or public website. | [ibelick/skills](https://github.com/ibelick/skills) | 2026-11-30 |
-| [baseline-ui](https://github.com/ibelick/skills/tree/main/skills/baseline-ui) | Quickly deslop UI code by fixing spacing, hierarchy, typography, and small layout issues. Use when the interface needs a fast cleanup or polish pass. | [ibelick/skills](https://github.com/ibelick/skills) | 2026-11-30 |
-| [cinetic](https://github.com/Leonxlnx/cinetic/tree/main/skills/cinetic) | Direct, animate, score and review films using the Cinetic Remotion kit. | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 2026-09-28 |
-| [logo-design](https://github.com/kaankiziltug/logo-design-skill/tree/main/skills/logo-design) | Professional logo and brand-mark design, from brief to production files. | [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) | 2026-09-26 |
-| [vox-explainer](https://github.com/charlie947/motion-graphics-skills/tree/main/skills/vox-explainer) | Make a short Vox-style documentary explainer (30-60 seconds) entirely in code with Claude Code. Torn paper, halftone texture, bold condensed type, motion on twos. | [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) | 2026-09-26 |
-| [motion-effects](https://github.com/charlie947/motion-graphics-skills/tree/main/skills/motion-effects) | Build any of 16 premium motion effects from scratch in your own brand, as one 8-second looping HTML file with window.seek(seconds) so it exports frame-exact to MP4 or GIF. | [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) | 2026-09-26 |
-| [launch-video](https://github.com/charlie947/motion-graphics-skills/tree/main/skills/launch-video) | Make a 30-45 second product launch video in code with Claude Code, the kind SaaS companies post on launch day. | [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) | 2026-09-26 |
-| [animated-chart](https://github.com/charlie947/motion-graphics-skills/tree/main/skills/animated-chart) | Make a looping animated chart for LinkedIn or a newsletter in code with Claude Code. Bars that become a line, a number that counts up, a before and after. Every value stays exactly as given. | [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) | 2026-09-26 |
+_No newly launched skills in the latest update._
 
 ## Frontend & Design
 
@@ -272,6 +258,7 @@ Skills from repositories created in the 90 days before 2026-12-25:
 | [screenshot](https://github.com/openai/skills/tree/main/skills/.curated/screenshot) | Use when the user explicitly asks for a desktop or system screenshot (full screen, specific app or window, or a pixel region), or when tool-specific capture capabilities are unavailable and an OS-level capture is needed. | [openai/skills](https://github.com/openai/skills) ⭐ 30.8k | ✅ |
 | [slack-gif-creator](https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator) | Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. | [anthropics/skills](https://github.com/anthropics/skills) ⭐ 212k | ✅ |
 | [speech](https://github.com/openai/skills/tree/main/skills/.curated/speech) | Use when the user asks for text-to-speech narration or voiceover, accessibility reads, audio prompts, or batch speech generation via the OpenAI Audio API; run the bundled CLI (scripts/text_to_speech.py) with built-in… | [openai/skills](https://github.com/openai/skills) ⭐ 30.8k | ✅ |
+| [stage-decide](https://github.com/Orkas-AI/Orkas-VideoStudio/tree/e643d7d1128f333f0898e730a72e788b97362f8b/packages/skills/stage-decide) | EDIT with content judgment: pick highlights, remove dead air or fillers, shorten recordings into a reviewable rough cut. | [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) ⭐ 820 | ✅ |
 | [subtitle-workflow](https://github.com/JimLiu/baocut/tree/main/skills/baocut/built-in-skills/subtitle-workflow) | Transcribes a video link or local audio/video, adds subtitles, and produces translated or bilingual subtitles, then exports subtitle files or the finished video. | [JimLiu/baocut](https://github.com/JimLiu/baocut) ⭐ 2k |  |
 | [transcribe](https://github.com/openai/skills/tree/main/skills/.curated/transcribe) | Transcribe audio files to text with optional diarization and known-speaker hints. Use when a user asks to transcribe speech from audio/video, extract text from recordings, or label speakers in interviews or meetings. | [openai/skills](https://github.com/openai/skills) ⭐ 30.8k | ✅ |
 | [video-design](https://github.com/digitalsamba/agent-video-toolkit/tree/main/.claude/skills/video-design) | Visual design for videos - colour by act, type scale, chart and layout rules for 16:9 and 9:16 scenes, a design.md handoff that any design skill can fill, and a contact-sheet critique of the render. | [digitalsamba/agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) ⭐ 3.2k |  |

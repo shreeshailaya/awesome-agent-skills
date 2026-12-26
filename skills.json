@@ -2,8 +2,8 @@
   "name": "Awesome Agent Skills",
   "description": "Curated directory of AI agent skills (SKILL.md) for Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and other agents.",
   "repository": "https://github.com/shreeshailaya/awesome-agent-skills",
-  "generated": "2026-12-25",
-  "count": 453,
+  "generated": "2026-12-27",
+  "count": 454,
   "categories": [
     {
       "name": "Frontend & Design",
@@ -15,7 +15,7 @@
     },
     {
       "name": "Media (Video, Image & Audio)",
-      "count": 38
+      "count": 39
     },
     {
       "name": "Meta: Skills & Agent Workflows",
@@ -423,6 +423,25 @@
       "last_updated": "2026-10-21",
       "repo_created": "2026-03-11",
       "added": "2026-12-25"
+    },
+    {
+      "name": "stage-decide",
+      "description": "EDIT with content judgment: pick highlights, remove dead air or fillers, shorten recordings into a reviewable rough cut.",
+      "category": "Media (Video, Image & Audio)",
+      "repo": "Orkas-AI/Orkas-VideoStudio",
+      "path": "packages/skills/stage-decide/SKILL.md",
+      "url": "https://github.com/Orkas-AI/Orkas-VideoStudio/tree/e643d7d1128f333f0898e730a72e788b97362f8b/packages/skills/stage-decide",
+      "raw_url": "https://raw.githubusercontent.com/Orkas-AI/Orkas-VideoStudio/e643d7d1128f333f0898e730a72e788b97362f8b/packages/skills/stage-decide/SKILL.md",
+      "stars": 820,
+      "official": true,
+      "agents": [
+        "Claude Code",
+        "Codex",
+        "Cursor"
+      ],
+      "last_updated": "2026-11-26",
+      "repo_created": "2026-06-30",
+      "added": "2026-12-27"
     },
     {
       "name": "train-sentence-transformers",
