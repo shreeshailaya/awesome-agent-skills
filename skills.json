@@ -3,7 +3,7 @@
   "description": "Curated directory of AI agent skills (SKILL.md) for Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and other agents.",
   "repository": "https://github.com/shreeshailaya/awesome-agent-skills",
   "generated": "2026-12-25",
-  "count": 453,
+  "count": 454,
   "categories": [
     {
       "name": "Frontend & Design",
@@ -11,7 +11,7 @@
     },
     {
       "name": "Productivity & Writing",
-      "count": 61
+      "count": 62
     },
     {
       "name": "Media (Video, Image & Audio)",
@@ -6932,6 +6932,21 @@
       "last_updated": "2025-12-01",
       "repo_created": "2025-09-22",
       "added": "2026-12-25"
+    },
+    {
+      "name": "mary4beauty",
+      "description": "Help customers of Mary4Beauty in Fellbach find current treatments, prices, first-visit information, directions, skincare articles and official booking links.",
+      "category": "Productivity & Writing",
+      "repo": "Mary4Beauty/mary4beauty-skills",
+      "path": "skills/mary4beauty/SKILL.md",
+      "url": "https://github.com/Mary4Beauty/mary4beauty-skills/tree/39775769dd39ed7d94393ce67680fe458e7963ce/skills/mary4beauty",
+      "raw_url": "https://raw.githubusercontent.com/Mary4Beauty/mary4beauty-skills/39775769dd39ed7d94393ce67680fe458e7963ce/skills/mary4beauty/SKILL.md",
+      "stars": 0,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-16",
+      "repo_created": "2026-12-16",
+      "added": "2026-12-27"
     }
   ]
 }

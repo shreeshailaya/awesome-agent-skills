@@ -1,13 +1,13 @@
 # Awesome Agent Skills
 
-[![Skills](https://img.shields.io/badge/skills-453-blue)](skills.json)
+[![Skills](https://img.shields.io/badge/skills-454-blue)](skills.json)
 [![Last updated](https://img.shields.io/badge/last%20updated-2026-12-25-green)](skills.json)
 [![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 [![Validate](https://github.com/shreeshailaya/awesome-agent-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/shreeshailaya/awesome-agent-skills/actions/workflows/validate.yml)
 
-> A curated directory of the best **AI agent skills** — the `SKILL.md` format — for **Claude Code**, **OpenAI Codex**, **Cursor**, **Gemini CLI**, **GitHub Copilot**, OpenCode and other coding agents. 453 skills from 119 repositories, sorted into 16 categories, with a machine-readable index ([skills.json](skills.json)) and a built-in skill ([SKILL.md](SKILL.md)) that lets an AI find the right skill for a task.
+> A curated directory of the best **AI agent skills** — the `SKILL.md` format — for **Claude Code**, **OpenAI Codex**, **Cursor**, **Gemini CLI**, **GitHub Copilot**, OpenCode and other coding agents. 454 skills from 120 repositories, sorted into 16 categories, with a machine-readable index ([skills.json](skills.json)) and a built-in skill ([SKILL.md](SKILL.md)) that lets an AI find the right skill for a task.
 
-**453 skills** · **119 source repositories** · **220 official** / **233 community** · Last updated **2026-12-25**
+**454 skills** · **120 source repositories** · **221 official** / **233 community** · Last updated **2026-12-25**
 
 ## What are agent skills?
 
@@ -48,7 +48,7 @@ curl -fsSL https://raw.githubusercontent.com/shreeshailaya/awesome-agent-skills/
 
 - [Recently added](#recently-added)
 - [Frontend & Design](#frontend--design) (75)
-- [Productivity & Writing](#productivity--writing) (61)
+- [Productivity & Writing](#productivity--writing) (62)
 - [Media (Video, Image & Audio)](#media-video-image--audio) (38)
 - [Meta: Skills & Agent Workflows](#meta-skills--agent-workflows) (32)
 - [DevOps & Cloud](#devops--cloud) (27)
@@ -70,21 +70,11 @@ Legend: ✅ **Official** means the skill is published by the organization or ven
 
 ## Recently added
 
-Skills from repositories created in the 90 days before 2026-12-25:
+Skills from repositories created in the 90 days before 2026-12-27:
 
 | Skill | Description | Source | Repo created |
 | --- | --- | --- | --- |
-| [explainer-video](https://github.com/doorlessai/explainer-video/tree/main/skills/explainer-video) | Replicate the visual styles of 100+ iconic YouTube 3D & animation channels including Vox, Kurzgesagt, Fern, 3Blue1Brown, Johnny Harris, LEMMiNO, Branch Education, OverSimplified, TED-Ed, Hoog and MetaBallStudios in pure… | [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | 2026-12-06 |
-| [improve-ui](https://github.com/ibelick/skills/tree/main/skills/improve-ui) | Audit an existing product surface against its own design evidence, identify verified UI problems, and write self-contained implementation plans for another agent. Strictly read-only on product source. | [ibelick/skills](https://github.com/ibelick/skills) | 2026-11-30 |
-| [fixing-accessibility](https://github.com/ibelick/skills/tree/main/skills/fixing-accessibility) | Audit and fix HTML accessibility issues including ARIA labels, keyboard navigation, focus management, color contrast, and form errors. Use when adding interactive controls, forms, dialogs, or reviewing WCAG compliance. | [ibelick/skills](https://github.com/ibelick/skills) | 2026-11-30 |
-| [create-design-md](https://github.com/ibelick/skills/tree/main/skills/create-design-md) | Create or update a DESIGN.md from an existing product repository or public website. | [ibelick/skills](https://github.com/ibelick/skills) | 2026-11-30 |
-| [baseline-ui](https://github.com/ibelick/skills/tree/main/skills/baseline-ui) | Quickly deslop UI code by fixing spacing, hierarchy, typography, and small layout issues. Use when the interface needs a fast cleanup or polish pass. | [ibelick/skills](https://github.com/ibelick/skills) | 2026-11-30 |
-| [cinetic](https://github.com/Leonxlnx/cinetic/tree/main/skills/cinetic) | Direct, animate, score and review films using the Cinetic Remotion kit. | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 2026-09-28 |
-| [logo-design](https://github.com/kaankiziltug/logo-design-skill/tree/main/skills/logo-design) | Professional logo and brand-mark design, from brief to production files. | [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) | 2026-09-26 |
-| [vox-explainer](https://github.com/charlie947/motion-graphics-skills/tree/main/skills/vox-explainer) | Make a short Vox-style documentary explainer (30-60 seconds) entirely in code with Claude Code. Torn paper, halftone texture, bold condensed type, motion on twos. | [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) | 2026-09-26 |
-| [motion-effects](https://github.com/charlie947/motion-graphics-skills/tree/main/skills/motion-effects) | Build any of 16 premium motion effects from scratch in your own brand, as one 8-second looping HTML file with window.seek(seconds) so it exports frame-exact to MP4 or GIF. | [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) | 2026-09-26 |
-| [launch-video](https://github.com/charlie947/motion-graphics-skills/tree/main/skills/launch-video) | Make a 30-45 second product launch video in code with Claude Code, the kind SaaS companies post on launch day. | [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) | 2026-09-26 |
-| [animated-chart](https://github.com/charlie947/motion-graphics-skills/tree/main/skills/animated-chart) | Make a looping animated chart for LinkedIn or a newsletter in code with Claude Code. Bars that become a line, a number that counts up, a before and after. Every value stays exactly as given. | [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) | 2026-09-26 |
+| [mary4beauty](https://github.com/Mary4Beauty/mary4beauty-skills/tree/39775769dd39ed7d94393ce67680fe458e7963ce/skills/mary4beauty) | Help customers of Mary4Beauty in Fellbach find current treatments, prices, first-visit information, directions, skincare articles and official booking links. | [Mary4Beauty/mary4beauty-skills](https://github.com/Mary4Beauty/mary4beauty-skills) | 2026-12-16 |
 
 ## Frontend & Design
 
@@ -203,6 +193,7 @@ Skills from repositories created in the 90 days before 2026-12-25:
 | [jupyter-notebook](https://github.com/openai/skills/tree/main/skills/.curated/jupyter-notebook) | Use when the user asks to create, scaffold, or edit Jupyter notebooks (.ipynb) for experiments, explorations, or tutorials; prefer the bundled templates and run the helper script new_notebook.py to generate a clean… | [openai/skills](https://github.com/openai/skills) ⭐ 30.8k | ✅ |
 | [linear](https://github.com/openai/skills/tree/main/skills/.curated/linear) | Manage issues, projects & team workflows in Linear. Use when the user wants to read, create or updates tickets in Linear. | [openai/skills](https://github.com/openai/skills) ⭐ 30.8k | ✅ |
 | [market-sizing](https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/market-sizing) | Estimate market size using TAM, SAM, and SOM with top-down and bottom-up approaches. Use when sizing a market opportunity, estimating addressable market, preparing for investor pitches, or evaluating market entry. | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) ⭐ 29k |  |
+| [mary4beauty](https://github.com/Mary4Beauty/mary4beauty-skills/tree/39775769dd39ed7d94393ce67680fe458e7963ce/skills/mary4beauty) | Help customers of Mary4Beauty in Fellbach find current treatments, prices, first-visit information, directions, skincare articles and official booking links. | [Mary4Beauty/mary4beauty-skills](https://github.com/Mary4Beauty/mary4beauty-skills) ⭐ 0 | ✅ |
 | [nature-polishing](https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-polishing) | Polish, translate, or tighten existing academic prose while preserving facts, terminology, and evidence boundaries. Use for 论文润色、学术翻译、正文精简, or manuscript LaTeX layout fixes. | [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) ⭐ 58.2k |  |
 | [nature-writing](https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-writing) | Draft or restructure scientific manuscript arguments, sections, and initial-submission materials from author-provided evidence. Use for 论文写作、章节起草、论证重构、正文压缩、首次投稿材料. | [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) ⭐ 58.2k |  |
 | [notion-apps](https://github.com/makenotion/skills/tree/main/skills/notion-apps) | Set up and scaffold Notion Apps with the Notion Apps SDK and ntn; use when starting a Notion App project. | [makenotion/skills](https://github.com/makenotion/skills) ⭐ 196 | ✅ |
