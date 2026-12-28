@@ -2,11 +2,11 @@
   "categories": [
     {
       "name": "Frontend & Design",
-      "count": 75
+      "count": 77
     },
     {
       "name": "Productivity & Writing",
-      "count": 61
+      "count": 64
     },
     {
       "name": "Media (Video, Image & Audio)",
@@ -14,11 +14,11 @@
     },
     {
       "name": "Meta: Skills & Agent Workflows",
-      "count": 32
+      "count": 35
     },
     {
       "name": "DevOps & Cloud",
-      "count": 27
+      "count": 29
     },
     {
       "name": "AI/ML & LLM Engineering",
@@ -30,31 +30,31 @@
     },
     {
       "name": "Backend & APIs",
-      "count": 23
+      "count": 24
     },
     {
       "name": "Documents & Office",
-      "count": 22
+      "count": 24
     },
     {
       "name": "Git & Code Review",
-      "count": 22
+      "count": 23
+    },
+    {
+      "name": "Marketing & SEO",
+      "count": 21
+    },
+    {
+      "name": "Testing & QA",
+      "count": 20
     },
     {
       "name": "Scientific & Research",
       "count": 19
     },
     {
-      "name": "Testing & QA",
-      "count": 19
-    },
-    {
-      "name": "Marketing & SEO",
-      "count": 18
-    },
-    {
       "name": "Security",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Databases",
@@ -62,7 +62,7 @@
     },
     {
       "name": "Data & Analytics",
-      "count": 12
+      "count": 13
     }
   ]
 }

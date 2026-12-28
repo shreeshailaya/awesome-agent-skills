@@ -2,16 +2,16 @@
   "name": "Awesome Agent Skills",
   "description": "Curated directory of AI agent skills (SKILL.md) for Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and other agents.",
   "repository": "https://github.com/shreeshailaya/awesome-agent-skills",
-  "generated": "2026-12-25",
-  "count": 453,
+  "generated": "2026-12-28",
+  "count": 473,
   "categories": [
     {
       "name": "Frontend & Design",
-      "count": 75
+      "count": 77
     },
     {
       "name": "Productivity & Writing",
-      "count": 61
+      "count": 64
     },
     {
       "name": "Media (Video, Image & Audio)",
@@ -19,11 +19,11 @@
     },
     {
       "name": "Meta: Skills & Agent Workflows",
-      "count": 32
+      "count": 35
     },
     {
       "name": "DevOps & Cloud",
-      "count": 27
+      "count": 29
     },
     {
       "name": "AI/ML & LLM Engineering",
@@ -35,31 +35,31 @@
     },
     {
       "name": "Backend & APIs",
-      "count": 23
+      "count": 24
     },
     {
       "name": "Documents & Office",
-      "count": 22
+      "count": 24
     },
     {
       "name": "Git & Code Review",
-      "count": 22
+      "count": 23
+    },
+    {
+      "name": "Marketing & SEO",
+      "count": 21
+    },
+    {
+      "name": "Testing & QA",
+      "count": 20
     },
     {
       "name": "Scientific & Research",
       "count": 19
     },
     {
-      "name": "Testing & QA",
-      "count": 19
-    },
-    {
-      "name": "Marketing & SEO",
-      "count": 18
-    },
-    {
       "name": "Security",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Databases",
@@ -67,7 +67,7 @@
     },
     {
       "name": "Data & Analytics",
-      "count": 12
+      "count": 13
     }
   ],
   "skills": [
@@ -2029,21 +2029,6 @@
       "added": "2026-12-25"
     },
     {
-      "name": "animate",
-      "description": "Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it…",
-      "category": "Frontend & Design",
-      "repo": "emilkowalski/skills",
-      "path": "skills/animate/SKILL.md",
-      "url": "https://github.com/emilkowalski/skills/tree/main/skills/animate",
-      "raw_url": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/animate/SKILL.md",
-      "stars": 67998,
-      "official": false,
-      "agents": [],
-      "last_updated": "2026-12-13",
-      "repo_created": "2026-03-16",
-      "added": "2026-12-25"
-    },
-    {
       "name": "antislop",
       "description": "Anti Slop: Rules for AI Coding Agents. Use when a task generates, edits, or reviews UI, web pages, user-facing copy, or code comments. Not for backend, data, infrastructure, or test-only work.",
       "category": "Frontend & Design",
@@ -2746,21 +2731,6 @@
       "agents": [],
       "last_updated": "2026-08-07",
       "repo_created": "2026-01-14",
-      "added": "2026-12-25"
-    },
-    {
-      "name": "review-animations",
-      "description": "Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned.",
-      "category": "Frontend & Design",
-      "repo": "emilkowalski/skills",
-      "path": "skills/review-animations/SKILL.md",
-      "url": "https://github.com/emilkowalski/skills/tree/main/skills/review-animations",
-      "raw_url": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/review-animations/SKILL.md",
-      "stars": 67998,
-      "official": false,
-      "agents": [],
-      "last_updated": "2026-12-13",
-      "repo_created": "2026-03-16",
       "added": "2026-12-25"
     },
     {
@@ -3879,21 +3849,6 @@
       "agents": [],
       "last_updated": "2026-12-21",
       "repo_created": "2025-12-09",
-      "added": "2026-12-25"
-    },
-    {
-      "name": "ffmpeg-skill",
-      "description": "Edit video and audio with local FFmpeg: cut, join, reframe, speed, captions, overlays, silence removal, sync, loudness, HDR to SDR, platform exports and checks.",
-      "category": "Media (Video, Image & Audio)",
-      "repo": "kajisho5/ffmpeg-skill",
-      "path": "SKILL.md",
-      "url": "https://github.com/kajisho5/ffmpeg-skill/blob/main/SKILL.md",
-      "raw_url": "https://raw.githubusercontent.com/kajisho5/ffmpeg-skill/main/SKILL.md",
-      "stars": 18682,
-      "official": false,
-      "agents": [],
-      "last_updated": "2026-12-04",
-      "repo_created": "2026-09-03",
       "added": "2026-12-25"
     },
     {
@@ -6932,6 +6887,351 @@
       "last_updated": "2025-12-01",
       "repo_created": "2025-09-22",
       "added": "2026-12-25"
+    },
+    {
+      "name": "wizard",
+      "description": "Generate an interactive bash wizard that walks a human through steps only they can do, such as provisioning infrastructure or setting up credentials and CI secrets.",
+      "category": "DevOps & Cloud",
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/wizard/SKILL.md",
+      "url": "https://github.com/mattpocock/skills/tree/main/skills/engineering/wizard",
+      "raw_url": "https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/wizard/SKILL.md",
+      "stars": 358734,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-27",
+      "repo_created": "2026-02-03",
+      "added": "2026-12-28"
+    },
+    {
+      "name": "wayfinder",
+      "description": "Plan work too big for one agent session as a shared map of decision tickets on your issue tracker, then resolve them one at a time.",
+      "category": "Meta: Skills & Agent Workflows",
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/wayfinder/SKILL.md",
+      "url": "https://github.com/mattpocock/skills/tree/main/skills/engineering/wayfinder",
+      "raw_url": "https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/wayfinder/SKILL.md",
+      "stars": 358734,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-27",
+      "repo_created": "2026-02-03",
+      "added": "2026-12-28"
+    },
+    {
+      "name": "break-ui",
+      "description": "Stress-test a UI with worst-case data (long names, unbreakable emails, missing fields, huge counts, empty states) and fix what breaks.",
+      "category": "Testing & QA",
+      "repo": "emilkowalski/skills",
+      "path": "skills/break-ui/SKILL.md",
+      "url": "https://github.com/emilkowalski/skills/tree/main/skills/break-ui",
+      "raw_url": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/break-ui/SKILL.md",
+      "stars": 68798,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-28",
+      "repo_created": "2026-03-16",
+      "added": "2026-12-28"
+    },
+    {
+      "name": "gestures",
+      "description": "Build drag, swipe and sheet interactions that track the finger 1:1 and stay interruptible.",
+      "category": "Frontend & Design",
+      "repo": "emilkowalski/skills",
+      "path": "skills/gestures/SKILL.md",
+      "url": "https://github.com/emilkowalski/skills/tree/main/skills/gestures",
+      "raw_url": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/gestures/SKILL.md",
+      "stars": 68798,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-28",
+      "repo_created": "2026-03-16",
+      "added": "2026-12-28"
+    },
+    {
+      "name": "choreograph",
+      "description": "Coordinate several elements that animate together: what moves, in what order, how much they overlap, and what stays still.",
+      "category": "Frontend & Design",
+      "repo": "emilkowalski/skills",
+      "path": "skills/choreograph/SKILL.md",
+      "url": "https://github.com/emilkowalski/skills/tree/main/skills/choreograph",
+      "raw_url": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/choreograph/SKILL.md",
+      "stars": 68798,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-28",
+      "repo_created": "2026-03-16",
+      "added": "2026-12-28"
+    },
+    {
+      "name": "ads",
+      "description": "Plan, run or fix paid ads on Google, Meta and LinkedIn, including whether ads are worth it and how to split channels and budget.",
+      "category": "Marketing & SEO",
+      "repo": "coreyhaines31/marketingskills",
+      "path": "skills/ads/SKILL.md",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/ads",
+      "raw_url": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/ads/SKILL.md",
+      "stars": 68881,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-25",
+      "repo_created": "2026-01-15",
+      "added": "2026-12-28"
+    },
+    {
+      "name": "aso",
+      "description": "Audit and optimize an App Store or Google Play listing: title, keywords, screenshots and why downloads are low.",
+      "category": "Marketing & SEO",
+      "repo": "coreyhaines31/marketingskills",
+      "path": "skills/aso/SKILL.md",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/aso",
+      "raw_url": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/aso/SKILL.md",
+      "stars": 68881,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-25",
+      "repo_created": "2026-01-15",
+      "added": "2026-12-28"
+    },
+    {
+      "name": "schema",
+      "description": "Add, fix or validate schema markup (JSON-LD) and pick the right type for a page.",
+      "category": "Marketing & SEO",
+      "repo": "coreyhaines31/marketingskills",
+      "path": "skills/schema/SKILL.md",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/schema",
+      "raw_url": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/schema/SKILL.md",
+      "stars": 68881,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-25",
+      "repo_created": "2026-01-15",
+      "added": "2026-12-28"
+    },
+    {
+      "name": "gke-upgrades",
+      "description": "Plan, execute and validate GKE cluster upgrades and maintenance for Standard and Autopilot clusters (official Google skill).",
+      "category": "DevOps & Cloud",
+      "repo": "google/skills",
+      "path": "skills/cloud/gke-upgrades/SKILL.md",
+      "url": "https://github.com/google/skills/tree/main/skills/cloud/gke-upgrades",
+      "raw_url": "https://raw.githubusercontent.com/google/skills/main/skills/cloud/gke-upgrades/SKILL.md",
+      "stars": 27833,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-27",
+      "repo_created": "2026-03-31",
+      "added": "2026-12-28"
+    },
+    {
+      "name": "bigquery-udfs",
+      "description": "Create, deploy and troubleshoot BigQuery user-defined functions and remote functions in SQL, JavaScript, Python and Cloud Run (official Google skill).",
+      "category": "Data & Analytics",
+      "repo": "google/skills",
+      "path": "skills/cloud/bigquery-udfs/SKILL.md",
+      "url": "https://github.com/google/skills/tree/main/skills/cloud/bigquery-udfs",
+      "raw_url": "https://raw.githubusercontent.com/google/skills/main/skills/cloud/bigquery-udfs/SKILL.md",
+      "stars": 27833,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-27",
+      "repo_created": "2026-03-31",
+      "added": "2026-12-28"
+    },
+    {
+      "name": "secops-hunt",
+      "description": "Proactive threat hunting in Google SecOps, including retroactive analysis of indicators of compromise (official Google skill).",
+      "category": "Security",
+      "repo": "google/skills",
+      "path": "skills/cloud/secops-hunt/SKILL.md",
+      "url": "https://github.com/google/skills/tree/main/skills/cloud/secops-hunt",
+      "raw_url": "https://raw.githubusercontent.com/google/skills/main/skills/cloud/secops-hunt/SKILL.md",
+      "stars": 27833,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-27",
+      "repo_created": "2026-03-31",
+      "added": "2026-12-28"
+    },
+    {
+      "name": "career-ops",
+      "description": "Open-source AI job search agent: evaluate offers, generate CVs, scan job portals and track applications.",
+      "category": "Productivity & Writing",
+      "repo": "career-ops-hq/career-ops",
+      "path": ".grok/skills/career-ops/SKILL.md",
+      "url": "https://github.com/career-ops-hq/career-ops/tree/main/.grok/skills/career-ops",
+      "raw_url": "https://raw.githubusercontent.com/career-ops-hq/career-ops/main/.grok/skills/career-ops/SKILL.md",
+      "stars": 91109,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-28",
+      "repo_created": "2026-04-04",
+      "added": "2026-12-28"
+    },
+    {
+      "name": "clone-website",
+      "description": "Rebuild existing web pages as working local code that matches their real content, assets, responsive layout and interactions.",
+      "category": "Frontend & Design",
+      "repo": "JCodesMore/ai-website-cloner-template",
+      "path": ".agents/skills/clone-website/SKILL.md",
+      "url": "https://github.com/JCodesMore/ai-website-cloner-template/tree/master/.agents/skills/clone-website",
+      "raw_url": "https://raw.githubusercontent.com/JCodesMore/ai-website-cloner-template/master/.agents/skills/clone-website/SKILL.md",
+      "stars": 41581,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-27",
+      "repo_created": "2026-03-13",
+      "added": "2026-12-28"
+    },
+    {
+      "name": "unslop",
+      "description": "Turn vibecoded, AI-looking UI into a designed interface with its own character, fixing spacing, color, icons and copy.",
+      "category": "Frontend & Design",
+      "repo": "heydamir/unslop",
+      "path": "skills/unslop/SKILL.md",
+      "url": "https://github.com/heydamir/unslop/tree/main/skills/unslop",
+      "raw_url": "https://raw.githubusercontent.com/heydamir/unslop/main/skills/unslop/SKILL.md",
+      "stars": 34515,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-26",
+      "repo_created": "2026-10-29",
+      "added": "2026-12-28"
+    },
+    {
+      "name": "understand",
+      "description": "Analyze a codebase into an interactive knowledge graph of its architecture, components and relationships.",
+      "category": "Git & Code Review",
+      "repo": "KnowifyLab/Understand-Anything",
+      "path": "understand-anything-plugin/skills/understand/SKILL.md",
+      "url": "https://github.com/KnowifyLab/Understand-Anything/tree/main/understand-anything-plugin/skills/understand",
+      "raw_url": "https://raw.githubusercontent.com/KnowifyLab/Understand-Anything/main/understand-anything-plugin/skills/understand/SKILL.md",
+      "stars": 97963,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-27",
+      "repo_created": "2026-03-15",
+      "added": "2026-12-28"
+    },
+    {
+      "name": "rust-anything",
+      "description": "Port or migrate TypeScript, Python, C, Go, Java and other languages to Rust with the rust-anything CLI or MCP tools.",
+      "category": "Backend & APIs",
+      "repo": "erkamyaman/rust-anything",
+      "path": "skills/rust-anything/SKILL.md",
+      "url": "https://github.com/erkamyaman/rust-anything/tree/main/skills/rust-anything",
+      "raw_url": "https://raw.githubusercontent.com/erkamyaman/rust-anything/main/skills/rust-anything/SKILL.md",
+      "stars": 18576,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-27",
+      "repo_created": "2026-11-16",
+      "added": "2026-12-28"
+    },
+    {
+      "name": "egm",
+      "description": "Start or resume Google's Elephant-Goldfish Model, a design-doc-first workflow with antagonistic reviews, from the task and project context.",
+      "category": "Meta: Skills & Agent Workflows",
+      "repo": "google/elephant-goldfish-model",
+      "path": "skills/egm/SKILL.md",
+      "url": "https://github.com/google/elephant-goldfish-model/tree/main/skills/egm",
+      "raw_url": "https://raw.githubusercontent.com/google/elephant-goldfish-model/main/skills/egm/SKILL.md",
+      "stars": 28487,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-27",
+      "repo_created": "2026-09-13",
+      "added": "2026-12-28"
+    },
+    {
+      "name": "reverse-any-video",
+      "description": "Rebuild any video file (motion graphics, talking heads, live action or AI footage) as an editable HyperFrames project, checked against the original.",
+      "category": "Media (Video, Image & Audio)",
+      "repo": "heygen-com/hyperframes",
+      "path": "skills/reverse-any-video/SKILL.md",
+      "url": "https://github.com/heygen-com/hyperframes/tree/main/skills/reverse-any-video",
+      "raw_url": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/skills/reverse-any-video/SKILL.md",
+      "stars": 115113,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-28",
+      "repo_created": "2026-03-10",
+      "added": "2026-12-28"
+    },
+    {
+      "name": "receipts",
+      "description": "Generate a personal Claude Code usage and impact report from local session transcripts, e.g. to justify usage or spend.",
+      "category": "Productivity & Writing",
+      "repo": "anthropics/claude-plugins-official",
+      "path": "plugins/receipts/skills/receipts/SKILL.md",
+      "url": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/receipts/skills/receipts",
+      "raw_url": "https://raw.githubusercontent.com/anthropics/claude-plugins-official/main/plugins/receipts/skills/receipts/SKILL.md",
+      "stars": 50783,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-25",
+      "repo_created": "2025-11-20",
+      "added": "2026-12-28"
+    },
+    {
+      "name": "writing-hookify-rules",
+      "description": "Write and configure hookify rules, the Claude Code plugin's simple way to add hooks that warn on or block agent actions.",
+      "category": "Meta: Skills & Agent Workflows",
+      "repo": "anthropics/claude-plugins-official",
+      "path": "plugins/hookify/skills/writing-rules/SKILL.md",
+      "url": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/hookify/skills/writing-rules",
+      "raw_url": "https://raw.githubusercontent.com/anthropics/claude-plugins-official/main/plugins/hookify/skills/writing-rules/SKILL.md",
+      "stars": 50783,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-25",
+      "repo_created": "2025-11-20",
+      "added": "2026-12-28"
+    },
+    {
+      "name": "spec",
+      "description": "Turn vague intent into a precise, executable spec, issue or ticket in five phases (gstack).",
+      "category": "Productivity & Writing",
+      "repo": "garrytan/gstack",
+      "path": "spec/SKILL.md",
+      "url": "https://github.com/garrytan/gstack/tree/main/spec",
+      "raw_url": "https://raw.githubusercontent.com/garrytan/gstack/main/spec/SKILL.md",
+      "stars": 146100,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-28",
+      "repo_created": "2026-03-11",
+      "added": "2026-12-28"
+    },
+    {
+      "name": "officecli-financial-model",
+      "description": "Build Excel financial models with OfficeCLI: 3-statement, DCF, LBO, SaaS unit economics and sensitivity analysis.",
+      "category": "Documents & Office",
+      "repo": "iOfficeAI/OfficeCLI",
+      "path": "skills/officecli-financial-model/SKILL.md",
+      "url": "https://github.com/iOfficeAI/OfficeCLI/tree/main/skills/officecli-financial-model",
+      "raw_url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/main/skills/officecli-financial-model/SKILL.md",
+      "stars": 34360,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-26",
+      "repo_created": "2026-03-15",
+      "added": "2026-12-28"
+    },
+    {
+      "name": "officecli-pitch-deck",
+      "description": "Build fundraising and investor pitch decks (seed through Series C, SAFE, convertible notes) as .pptx with OfficeCLI.",
+      "category": "Documents & Office",
+      "repo": "iOfficeAI/OfficeCLI",
+      "path": "skills/officecli-pitch-deck/SKILL.md",
+      "url": "https://github.com/iOfficeAI/OfficeCLI/tree/main/skills/officecli-pitch-deck",
+      "raw_url": "https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/main/skills/officecli-pitch-deck/SKILL.md",
+      "stars": 34360,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-26",
+      "repo_created": "2026-03-15",
+      "added": "2026-12-28"
     }
   ]
 }
