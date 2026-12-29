@@ -3,11 +3,11 @@
   "description": "Curated directory of AI agent skills (SKILL.md) for Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and other agents.",
   "repository": "https://github.com/shreeshailaya/awesome-agent-skills",
   "generated": "2026-12-28",
-  "count": 473,
+  "count": 490,
   "categories": [
     {
       "name": "Frontend & Design",
-      "count": 77
+      "count": 80
     },
     {
       "name": "Productivity & Writing",
@@ -15,15 +15,15 @@
     },
     {
       "name": "Media (Video, Image & Audio)",
-      "count": 38
+      "count": 40
     },
     {
       "name": "Meta: Skills & Agent Workflows",
-      "count": 35
+      "count": 37
     },
     {
       "name": "DevOps & Cloud",
-      "count": 29
+      "count": 31
     },
     {
       "name": "AI/ML & LLM Engineering",
@@ -43,7 +43,7 @@
     },
     {
       "name": "Git & Code Review",
-      "count": 23
+      "count": 26
     },
     {
       "name": "Marketing & SEO",
@@ -51,7 +51,7 @@
     },
     {
       "name": "Testing & QA",
-      "count": 20
+      "count": 21
     },
     {
       "name": "Scientific & Research",
@@ -59,15 +59,15 @@
     },
     {
       "name": "Security",
-      "count": 19
+      "count": 20
     },
     {
       "name": "Databases",
-      "count": 15
+      "count": 17
     },
     {
       "name": "Data & Analytics",
-      "count": 13
+      "count": 14
     }
   ],
   "skills": [
@@ -7232,6 +7232,261 @@
       "last_updated": "2026-12-26",
       "repo_created": "2026-03-15",
       "added": "2026-12-28"
+    },
+    {
+      "name": "retro",
+      "description": "Conduct a retrospective on a coding session.",
+      "category": "Meta: Skills & Agent Workflows",
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/retro/SKILL.md",
+      "url": "https://github.com/mattpocock/skills/tree/main/skills/engineering/retro",
+      "raw_url": "https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/retro/SKILL.md",
+      "stars": 359627,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-04",
+      "repo_created": "2026-02-03",
+      "added": "2026-12-29"
+    },
+    {
+      "name": "implement-spec",
+      "description": "Implement the result of /to-spec and /to-tickets in code.",
+      "category": "Meta: Skills & Agent Workflows",
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/implement-spec/SKILL.md",
+      "url": "https://github.com/mattpocock/skills/tree/main/skills/engineering/implement-spec",
+      "raw_url": "https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/implement-spec/SKILL.md",
+      "stars": 359627,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-05",
+      "repo_created": "2026-02-03",
+      "added": "2026-12-29"
+    },
+    {
+      "name": "gstack-ship",
+      "description": "Ship it: merge the base, run the tests, write the VERSION and CHANGELOG entry, push and create or update the PR.",
+      "category": "Git & Code Review",
+      "repo": "garrytan/gstack",
+      "path": "ship/SKILL.md",
+      "url": "https://github.com/garrytan/gstack/tree/main/ship",
+      "raw_url": "https://raw.githubusercontent.com/garrytan/gstack/main/ship/SKILL.md",
+      "stars": 146253,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-29",
+      "repo_created": "2026-03-11",
+      "added": "2026-12-29"
+    },
+    {
+      "name": "canary",
+      "description": "Post-deploy canary monitoring after a release.",
+      "category": "DevOps & Cloud",
+      "repo": "garrytan/gstack",
+      "path": "canary/SKILL.md",
+      "url": "https://github.com/garrytan/gstack/tree/main/canary",
+      "raw_url": "https://raw.githubusercontent.com/garrytan/gstack/main/canary/SKILL.md",
+      "stars": 146253,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-27",
+      "repo_created": "2026-03-11",
+      "added": "2026-12-29"
+    },
+    {
+      "name": "health",
+      "description": "Code quality dashboard that wraps typecheck, lint, tests, and dead-code checks into a weighted 0-10 score over time.",
+      "category": "Testing & QA",
+      "repo": "garrytan/gstack",
+      "path": "health/SKILL.md",
+      "url": "https://github.com/garrytan/gstack/tree/main/health",
+      "raw_url": "https://raw.githubusercontent.com/garrytan/gstack/main/health/SKILL.md",
+      "stars": 146253,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-23",
+      "repo_created": "2026-03-11",
+      "added": "2026-12-29"
+    },
+    {
+      "name": "review",
+      "description": "Review a diff before it lands: local changes, a branch, or a PR.",
+      "category": "Git & Code Review",
+      "repo": "garrytan/gstack",
+      "path": "review/SKILL.md",
+      "url": "https://github.com/garrytan/gstack/tree/main/review",
+      "raw_url": "https://raw.githubusercontent.com/garrytan/gstack/main/review/SKILL.md",
+      "stars": 146253,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-26",
+      "repo_created": "2026-03-11",
+      "added": "2026-12-29"
+    },
+    {
+      "name": "prototype",
+      "description": "Build several genuinely different versions of a UI piece behind a live visual picker, then promote the one that feels right.",
+      "category": "Frontend & Design",
+      "repo": "emilkowalski/skills",
+      "path": "skills/prototype/SKILL.md",
+      "url": "https://github.com/emilkowalski/skills/tree/main/skills/prototype",
+      "raw_url": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/prototype/SKILL.md",
+      "stars": 69019,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-25",
+      "repo_created": "2026-03-16",
+      "added": "2026-12-29"
+    },
+    {
+      "name": "fix-layout-shift",
+      "description": "Fix interfaces that move when they shouldn't: content jumping as fonts, images, or data arrive, jittering numbers, shifting buttons.",
+      "category": "Frontend & Design",
+      "repo": "emilkowalski/skills",
+      "path": "skills/fix-layout-shift/SKILL.md",
+      "url": "https://github.com/emilkowalski/skills/tree/main/skills/fix-layout-shift",
+      "raw_url": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/fix-layout-shift/SKILL.md",
+      "stars": 69019,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-26",
+      "repo_created": "2026-03-16",
+      "added": "2026-12-29"
+    },
+    {
+      "name": "animation-vocabulary",
+      "description": "Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term.",
+      "category": "Frontend & Design",
+      "repo": "emilkowalski/skills",
+      "path": "skills/animation-vocabulary/SKILL.md",
+      "url": "https://github.com/emilkowalski/skills/tree/main/skills/animation-vocabulary",
+      "raw_url": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/animation-vocabulary/SKILL.md",
+      "stars": 69019,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-26",
+      "repo_created": "2026-03-16",
+      "added": "2026-12-29"
+    },
+    {
+      "name": "open-code-review-delegate",
+      "description": "Review workspace changes, PRs, commits, or branch comparisons with the host agent's model, using OCR's CLI to select files and resolve rules.",
+      "category": "Git & Code Review",
+      "repo": "alibaba/open-code-review",
+      "path": "skills/open-code-review-delegate/SKILL.md",
+      "url": "https://github.com/alibaba/open-code-review/tree/main/skills/open-code-review-delegate",
+      "raw_url": "https://raw.githubusercontent.com/alibaba/open-code-review/main/skills/open-code-review-delegate/SKILL.md",
+      "stars": 62282,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-23",
+      "repo_created": "2026-05-18",
+      "added": "2026-12-29"
+    },
+    {
+      "name": "gke-inference",
+      "description": "Deploy and optimize AI/ML inference workloads and LLMs on GKE using GPUs, TPUs, and model servers.",
+      "category": "DevOps & Cloud",
+      "repo": "google/skills",
+      "path": "skills/cloud/gke-inference/SKILL.md",
+      "url": "https://github.com/google/skills/tree/main/skills/cloud/gke-inference",
+      "raw_url": "https://raw.githubusercontent.com/google/skills/main/skills/cloud/gke-inference/SKILL.md",
+      "stars": 27914,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-16",
+      "repo_created": "2026-03-31",
+      "added": "2026-12-29"
+    },
+    {
+      "name": "secops-triage",
+      "description": "Expert guidance for triaging security alerts in Google SecOps and separating false positives from true positives.",
+      "category": "Security",
+      "repo": "google/skills",
+      "path": "skills/cloud/secops-triage/SKILL.md",
+      "url": "https://github.com/google/skills/tree/main/skills/cloud/secops-triage",
+      "raw_url": "https://raw.githubusercontent.com/google/skills/main/skills/cloud/secops-triage/SKILL.md",
+      "stars": 27914,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-15",
+      "repo_created": "2026-03-31",
+      "added": "2026-12-29"
+    },
+    {
+      "name": "alloydb-basics",
+      "description": "Manage AlloyDB for PostgreSQL clusters, instances, and backups, with AlloyDB MCP tools for automated operations.",
+      "category": "Databases",
+      "repo": "google/skills",
+      "path": "skills/cloud/alloydb-basics/SKILL.md",
+      "url": "https://github.com/google/skills/tree/main/skills/cloud/alloydb-basics",
+      "raw_url": "https://raw.githubusercontent.com/google/skills/main/skills/cloud/alloydb-basics/SKILL.md",
+      "stars": 27914,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-10",
+      "repo_created": "2026-03-31",
+      "added": "2026-12-29"
+    },
+    {
+      "name": "bigquery-ai-ml",
+      "description": "Use BigQuery's built-in ML and GenAI capabilities in SQL for forecasting, prediction, and advanced analytics.",
+      "category": "Data & Analytics",
+      "repo": "google/skills",
+      "path": "skills/cloud/bigquery-ai-ml/SKILL.md",
+      "url": "https://github.com/google/skills/tree/main/skills/cloud/bigquery-ai-ml",
+      "raw_url": "https://raw.githubusercontent.com/google/skills/main/skills/cloud/bigquery-ai-ml/SKILL.md",
+      "stars": 27914,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-11-24",
+      "repo_created": "2026-03-31",
+      "added": "2026-12-29"
+    },
+    {
+      "name": "spanner-basics",
+      "description": "Provision Cloud Spanner instances and databases, design performant schemas, and query data.",
+      "category": "Databases",
+      "repo": "google/skills",
+      "path": "skills/cloud/spanner-basics/SKILL.md",
+      "url": "https://github.com/google/skills/tree/main/skills/cloud/spanner-basics",
+      "raw_url": "https://raw.githubusercontent.com/google/skills/main/skills/cloud/spanner-basics/SKILL.md",
+      "stars": 27914,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-10",
+      "repo_created": "2026-03-31",
+      "added": "2026-12-29"
+    },
+    {
+      "name": "ffmpeg-skill",
+      "description": "Edit video and sound with self-checking one-command FFmpeg operations: cut, join, resize, captions, loudness, GIFs, and more.",
+      "category": "Media (Video, Image & Audio)",
+      "repo": "kajisho5/ffmpeg-skill",
+      "path": "skills/ffmpeg-skill/SKILL.md",
+      "url": "https://github.com/kajisho5/ffmpeg-skill/tree/main/skills/ffmpeg-skill",
+      "raw_url": "https://raw.githubusercontent.com/kajisho5/ffmpeg-skill/main/skills/ffmpeg-skill/SKILL.md",
+      "stars": 19047,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-26",
+      "repo_created": "2026-09-03",
+      "added": "2026-12-29"
+    },
+    {
+      "name": "remotion-interactivity",
+      "description": "Structure Remotion markup so it becomes editable in Remotion Studio.",
+      "category": "Media (Video, Image & Audio)",
+      "repo": "remotion-dev/skills",
+      "path": "skills/remotion-interactivity/SKILL.md",
+      "url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-interactivity",
+      "raw_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-interactivity/SKILL.md",
+      "stars": 10523,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-28",
+      "repo_created": "2026-01-19",
+      "added": "2026-12-29"
     }
   ]
 }
