@@ -10,18 +10,22 @@
     },
     {
       "name": "Media (Video, Image & Audio)",
-      "count": 40
+      "count": 42
     },
     {
       "name": "Meta: Skills & Agent Workflows",
-      "count": 37
+      "count": 40
     },
     {
       "name": "DevOps & Cloud",
-      "count": 31
+      "count": 32
     },
     {
       "name": "AI/ML & LLM Engineering",
+      "count": 29
+    },
+    {
+      "name": "Backend & APIs",
       "count": 26
     },
     {
@@ -33,24 +37,20 @@
       "count": 26
     },
     {
-      "name": "Backend & APIs",
-      "count": 24
-    },
-    {
       "name": "Documents & Office",
       "count": 24
     },
     {
       "name": "Marketing & SEO",
+      "count": 23
+    },
+    {
+      "name": "Security",
       "count": 21
     },
     {
       "name": "Testing & QA",
       "count": 21
-    },
-    {
-      "name": "Security",
-      "count": 20
     },
     {
       "name": "Scientific & Research",

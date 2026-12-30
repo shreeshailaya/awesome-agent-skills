@@ -2,8 +2,8 @@
   "name": "Awesome Agent Skills",
   "description": "Curated directory of AI agent skills (SKILL.md) for Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and other agents.",
   "repository": "https://github.com/shreeshailaya/awesome-agent-skills",
-  "generated": "2026-12-28",
-  "count": 490,
+  "generated": "2026-12-30",
+  "count": 504,
   "categories": [
     {
       "name": "Frontend & Design",
@@ -15,19 +15,19 @@
     },
     {
       "name": "Media (Video, Image & Audio)",
-      "count": 40
+      "count": 42
     },
     {
       "name": "Meta: Skills & Agent Workflows",
-      "count": 37
+      "count": 40
     },
     {
       "name": "DevOps & Cloud",
-      "count": 31
+      "count": 32
     },
     {
       "name": "AI/ML & LLM Engineering",
-      "count": 26
+      "count": 29
     },
     {
       "name": "Mobile Development",
@@ -35,7 +35,7 @@
     },
     {
       "name": "Backend & APIs",
-      "count": 24
+      "count": 26
     },
     {
       "name": "Documents & Office",
@@ -47,7 +47,7 @@
     },
     {
       "name": "Marketing & SEO",
-      "count": 21
+      "count": 23
     },
     {
       "name": "Testing & QA",
@@ -59,7 +59,7 @@
     },
     {
       "name": "Security",
-      "count": 20
+      "count": 21
     },
     {
       "name": "Databases",
@@ -7487,6 +7487,216 @@
       "last_updated": "2026-12-28",
       "repo_created": "2026-01-19",
       "added": "2026-12-29"
+    },
+    {
+      "name": "source-driven-development",
+      "description": "Ground every implementation decision in official documentation, producing source-cited code free of outdated patterns.",
+      "category": "Meta: Skills & Agent Workflows",
+      "repo": "addyosmani/agent-skills",
+      "path": "skills/source-driven-development/SKILL.md",
+      "url": "https://github.com/addyosmani/agent-skills/tree/main/skills/source-driven-development",
+      "raw_url": "https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/source-driven-development/SKILL.md",
+      "stars": 127463,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-11-28",
+      "repo_created": "2026-02-15",
+      "added": "2026-12-30"
+    },
+    {
+      "name": "doubt-driven-development",
+      "description": "Subject every non-trivial decision to a fresh-context adversarial review before it stands.",
+      "category": "Meta: Skills & Agent Workflows",
+      "repo": "addyosmani/agent-skills",
+      "path": "skills/doubt-driven-development/SKILL.md",
+      "url": "https://github.com/addyosmani/agent-skills/tree/main/skills/doubt-driven-development",
+      "raw_url": "https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/doubt-driven-development/SKILL.md",
+      "stars": 127463,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-11-01",
+      "repo_created": "2026-02-15",
+      "added": "2026-12-30"
+    },
+    {
+      "name": "hf-mem",
+      "description": "Estimate the GPU memory a Hugging Face model needs (weights, KV cache, overhead) and whether it fits, without downloading it.",
+      "category": "AI/ML & LLM Engineering",
+      "repo": "huggingface/skills",
+      "path": "skills/hf-mem/SKILL.md",
+      "url": "https://github.com/huggingface/skills/tree/main/skills/hf-mem",
+      "raw_url": "https://raw.githubusercontent.com/huggingface/skills/main/skills/hf-mem/SKILL.md",
+      "stars": 11591,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-11-17",
+      "repo_created": "2025-11-24",
+      "added": "2026-12-30"
+    },
+    {
+      "name": "huggingface-zerogpu",
+      "description": "Build AI demos on Gradio and Hugging Face Spaces ZeroGPU, handling @spaces.GPU and ZeroGPU-specific constraints.",
+      "category": "AI/ML & LLM Engineering",
+      "repo": "huggingface/skills",
+      "path": "skills/huggingface-zerogpu/SKILL.md",
+      "url": "https://github.com/huggingface/skills/tree/main/skills/huggingface-zerogpu",
+      "raw_url": "https://raw.githubusercontent.com/huggingface/skills/main/skills/huggingface-zerogpu/SKILL.md",
+      "stars": 11591,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-05-20",
+      "repo_created": "2025-11-24",
+      "added": "2026-12-30"
+    },
+    {
+      "name": "gemini-live-api",
+      "description": "Build, integrate, and troubleshoot Gemini Live API (BidiGenerateContent) WebSocket clients and sessions.",
+      "category": "AI/ML & LLM Engineering",
+      "repo": "google/skills",
+      "path": "skills/cloud/gemini-live-api/SKILL.md",
+      "url": "https://github.com/google/skills/tree/main/skills/cloud/gemini-live-api",
+      "raw_url": "https://raw.githubusercontent.com/google/skills/main/skills/cloud/gemini-live-api/SKILL.md",
+      "stars": 27959,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-11",
+      "repo_created": "2026-03-31",
+      "added": "2026-12-30"
+    },
+    {
+      "name": "gke-networking",
+      "description": "Plan and configure core GKE cluster networking: private clusters, VPC-native mode, DNS, egress, Dataplane V2, and IP planning.",
+      "category": "DevOps & Cloud",
+      "repo": "google/skills",
+      "path": "skills/cloud/gke-networking/SKILL.md",
+      "url": "https://github.com/google/skills/tree/main/skills/cloud/gke-networking",
+      "raw_url": "https://raw.githubusercontent.com/google/skills/main/skills/cloud/gke-networking/SKILL.md",
+      "stars": 27959,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-16",
+      "repo_created": "2026-03-31",
+      "added": "2026-12-30"
+    },
+    {
+      "name": "msbuild",
+      "description": "Troubleshoot and author MSBuild build infrastructure: failing builds, restores, binlogs, and build performance.",
+      "category": "Backend & APIs",
+      "repo": "dotnet/skills",
+      "path": "plugins/dotnet/skills/msbuild/SKILL.md",
+      "url": "https://github.com/dotnet/skills/tree/main/plugins/dotnet/skills/msbuild",
+      "raw_url": "https://raw.githubusercontent.com/dotnet/skills/main/plugins/dotnet/skills/msbuild/SKILL.md",
+      "stars": 6658,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-14",
+      "repo_created": "2026-02-03",
+      "added": "2026-12-30"
+    },
+    {
+      "name": "csharp-refactoring",
+      "description": "Safely refactor C#/.NET code (rename, move, extract, inline, modernize) without changing behavior.",
+      "category": "Backend & APIs",
+      "repo": "dotnet/skills",
+      "path": "plugins/dotnet/skills/csharp-refactoring/SKILL.md",
+      "url": "https://github.com/dotnet/skills/tree/main/plugins/dotnet/skills/csharp-refactoring",
+      "raw_url": "https://raw.githubusercontent.com/dotnet/skills/main/plugins/dotnet/skills/csharp-refactoring/SKILL.md",
+      "stars": 6658,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-11-04",
+      "repo_created": "2026-02-03",
+      "added": "2026-12-30"
+    },
+    {
+      "name": "paywalls",
+      "description": "Create or improve in-app paywalls and upgrade moments: upgrade screens, feature gates, trial-expired and mobile subscription paywalls.",
+      "category": "Marketing & SEO",
+      "repo": "coreyhaines31/marketingskills",
+      "path": "skills/paywalls/SKILL.md",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/paywalls",
+      "raw_url": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/paywalls/SKILL.md",
+      "stars": 69473,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-11-20",
+      "repo_created": "2026-01-15",
+      "added": "2026-12-30"
+    },
+    {
+      "name": "onboarding",
+      "description": "Improve user onboarding and activation: first-run experience, aha moments, checklists, empty states, and time to value.",
+      "category": "Marketing & SEO",
+      "repo": "coreyhaines31/marketingskills",
+      "path": "skills/onboarding/SKILL.md",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/onboarding",
+      "raw_url": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/onboarding/SKILL.md",
+      "stars": 69473,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-11",
+      "repo_created": "2026-01-15",
+      "added": "2026-12-30"
+    },
+    {
+      "name": "skillevaluator",
+      "description": "Run and interpret NVIDIA SkillEvaluator to benchmark, score, and CI-gate agent skills (SKILL.md).",
+      "category": "Meta: Skills & Agent Workflows",
+      "repo": "NVIDIA/SkillEvaluator",
+      "path": "skills/skillevaluator/SKILL.md",
+      "url": "https://github.com/NVIDIA/SkillEvaluator/tree/main/skills/skillevaluator",
+      "raw_url": "https://raw.githubusercontent.com/NVIDIA/SkillEvaluator/main/skills/skillevaluator/SKILL.md",
+      "stars": 5208,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-08",
+      "repo_created": "2026-06-24",
+      "added": "2026-12-30"
+    },
+    {
+      "name": "scenario",
+      "description": "Connect an agent to Scenario via MCP to generate images, video, 3D, audio, sprites, textures, and game assets.",
+      "category": "Media (Video, Image & Audio)",
+      "repo": "scenario-labs/skills",
+      "path": "skills/scenario/SKILL.md",
+      "url": "https://github.com/scenario-labs/skills/tree/main/skills/scenario",
+      "raw_url": "https://raw.githubusercontent.com/scenario-labs/skills/main/skills/scenario/SKILL.md",
+      "stars": 6206,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-26",
+      "repo_created": "2026-08-12",
+      "added": "2026-12-30"
+    },
+    {
+      "name": "ctf-web",
+      "description": "Web exploitation techniques for CTF challenges: XSS, SQLi, SSTI, SSRF, JWT, auth bypass, request smuggling, OAuth/SAML, and more.",
+      "category": "Security",
+      "repo": "ljagiello/ctf-skills",
+      "path": "ctf-web/SKILL.md",
+      "url": "https://github.com/ljagiello/ctf-skills/tree/main/ctf-web",
+      "raw_url": "https://raw.githubusercontent.com/ljagiello/ctf-skills/main/ctf-web/SKILL.md",
+      "stars": 3951,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-11-30",
+      "repo_created": "2026-02-01",
+      "added": "2026-12-30"
+    },
+    {
+      "name": "remotion-to-hyperframes",
+      "description": "Port existing video code or footage (Remotion, Motion Canvas, Lottie, Three.js, etc.) into HyperFrames and verify it frame by frame.",
+      "category": "Media (Video, Image & Audio)",
+      "repo": "heygen-com/hyperframes",
+      "path": "skills/remotion-to-hyperframes/SKILL.md",
+      "url": "https://github.com/heygen-com/hyperframes/tree/main/skills/remotion-to-hyperframes",
+      "raw_url": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/skills/remotion-to-hyperframes/SKILL.md",
+      "stars": 116479,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-21",
+      "repo_created": "2026-03-10",
+      "added": "2026-12-30"
     }
   ]
 }
