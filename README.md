@@ -1,13 +1,13 @@
 # Awesome Agent Skills
 
-[![Skills](https://img.shields.io/badge/skills-504-blue)](skills.json)
+[![Skills](https://img.shields.io/badge/skills-505-blue)](skills.json)
 [![Last updated](https://img.shields.io/badge/last%20updated-2026-12-30-green)](skills.json)
 [![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 [![Validate](https://github.com/shreeshailaya/awesome-agent-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/shreeshailaya/awesome-agent-skills/actions/workflows/validate.yml)
 
-> A curated directory of the best **AI agent skills** — the `SKILL.md` format — for **Claude Code**, **OpenAI Codex**, **Cursor**, **Gemini CLI**, **GitHub Copilot**, OpenCode and other coding agents. 504 skills from 129 repositories, sorted into 16 categories, with a machine-readable index ([skills.json](skills.json)) and a built-in skill ([SKILL.md](SKILL.md)) that lets an AI find the right skill for a task.
+> A curated directory of the best **AI agent skills** — the `SKILL.md` format — for **Claude Code**, **OpenAI Codex**, **Cursor**, **Gemini CLI**, **GitHub Copilot**, OpenCode and other coding agents. 505 skills from 130 repositories, sorted into 16 categories, with a machine-readable index ([skills.json](skills.json)) and a built-in skill ([SKILL.md](SKILL.md)) that lets an AI find the right skill for a task.
 
-**504 skills** · **129 source repositories** · **241 official** / **263 community** · Last updated **2026-12-30**
+**505 skills** · **130 source repositories** · **242 official** / **263 community** · Last updated **2026-12-30**
 
 ## What are agent skills?
 
@@ -53,7 +53,7 @@ curl -fsSL https://raw.githubusercontent.com/shreeshailaya/awesome-agent-skills/
 - [Meta: Skills & Agent Workflows](#meta-skills--agent-workflows) (40)
 - [DevOps & Cloud](#devops--cloud) (32)
 - [AI/ML & LLM Engineering](#aiml--llm-engineering) (29)
-- [Backend & APIs](#backend--apis) (26)
+- [Backend & APIs](#backend--apis) (27)
 - [Git & Code Review](#git--code-review) (26)
 - [Mobile Development](#mobile-development) (26)
 - [Documents & Office](#documents--office) (24)
@@ -70,7 +70,11 @@ Legend: ✅ **Official** means the skill is published by the organization or ven
 
 ## Recently added
 
-_No newly launched skills in the latest update._
+Skills from repositories created in the 90 days before 2026-12-30:
+
+| Skill | Description | Source | Repo created |
+| --- | --- | --- | --- |
+| [thejobsapi](https://github.com/thejobsapi/skills/tree/main/skills/thejobsapi) | Search The Jobs API for openings by title, city or remote status. Use for its free US job sample or when the user asks to search with their connected account. | [thejobsapi/skills](https://github.com/thejobsapi/skills) | 2026-12-24 |
 
 ## Frontend & Design
 
@@ -429,6 +433,7 @@ _No newly launched skills in the latest update._
 | [stripe-best-practices](https://github.com/stripe/ai/tree/main/skills/stripe-best-practices) | Guides Stripe integration decisions across development and test environment planning (separate sandboxes vs the shared test mode sandbox), API selection (Checkout Sessions versus PaymentIntents), Connect platform setup… | [stripe/ai](https://github.com/stripe/ai) ⭐ 2.2k | ✅ |
 | [stripe-docs](https://github.com/stripe/ai/tree/main/skills/stripe-docs) | Use when the user or agent needs to read, search, or look up Stripe documentation or API reference. Prefer this over curl or WebFetch for any docs.stripe.com content. Use to fetch gated documentation. | [stripe/ai](https://github.com/stripe/ai) ⭐ 2.2k | ✅ |
 | [stripe-implementation-planner](https://github.com/stripe/ai/tree/main/skills/stripe-implementation-planner) | Plans Stripe product selection and integration architecture for an initial Stripe setup or a material expansion of an existing setup. | [stripe/ai](https://github.com/stripe/ai) ⭐ 2.2k | ✅ |
+| [thejobsapi](https://github.com/thejobsapi/skills/tree/main/skills/thejobsapi) | Search The Jobs API for openings by title, city or remote status. Use for its free US job sample or when the user asks to search with their connected account. | [thejobsapi/skills](https://github.com/thejobsapi/skills) ⭐ 0 | ✅ |
 | [typescript-magician](https://github.com/mcollina/skills/tree/main/skills/typescript-magician) | Designs complex generic types, refactors any types to strict alternatives, creates type guards and utility types, and resolves TypeScript compiler errors. | [mcollina/skills](https://github.com/mcollina/skills) ⭐ 2k |  |
 | [wp-rest-api](https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-rest-api) | Use when building, extending, or debugging WordPress REST API endpoints/routes: register_rest_route, WP_REST_Controller/controller classes, schema/argument validation, permission_callback/authentication, response… | [WordPress/agent-skills](https://github.com/WordPress/agent-skills) ⭐ 2.5k | ✅ |
 
