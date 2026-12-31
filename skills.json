@@ -3,15 +3,15 @@
   "description": "Curated directory of AI agent skills (SKILL.md) for Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and other agents.",
   "repository": "https://github.com/shreeshailaya/awesome-agent-skills",
   "generated": "2026-12-30",
-  "count": 505,
+  "count": 526,
   "categories": [
     {
       "name": "Frontend & Design",
-      "count": 80
+      "count": 83
     },
     {
       "name": "Productivity & Writing",
-      "count": 64
+      "count": 66
     },
     {
       "name": "Media (Video, Image & Audio)",
@@ -19,19 +19,19 @@
     },
     {
       "name": "Meta: Skills & Agent Workflows",
-      "count": 40
+      "count": 42
     },
     {
       "name": "DevOps & Cloud",
-      "count": 32
+      "count": 35
     },
     {
       "name": "AI/ML & LLM Engineering",
-      "count": 29
+      "count": 32
     },
     {
       "name": "Mobile Development",
-      "count": 26
+      "count": 27
     },
     {
       "name": "Backend & APIs",
@@ -39,7 +39,7 @@
     },
     {
       "name": "Documents & Office",
-      "count": 24
+      "count": 25
     },
     {
       "name": "Git & Code Review",
@@ -55,15 +55,15 @@
     },
     {
       "name": "Scientific & Research",
-      "count": 19
+      "count": 20
     },
     {
       "name": "Security",
-      "count": 21
+      "count": 25
     },
     {
       "name": "Databases",
-      "count": 17
+      "count": 18
     },
     {
       "name": "Data & Analytics",
@@ -7697,6 +7697,321 @@
       "last_updated": "2026-12-21",
       "repo_created": "2026-03-10",
       "added": "2026-12-30"
+    },
+    {
+      "name": "diagnosing-superpowers",
+      "description": "Diagnoses a Superpowers session that went wrong (repeated work, ignored plans, skills that didn't fire, cost or slowness) and can build a bug report for the maintainers.",
+      "category": "Meta: Skills & Agent Workflows",
+      "repo": "obra/superpowers",
+      "path": "skills/diagnosing-superpowers/SKILL.md",
+      "url": "https://github.com/obra/superpowers/tree/main/skills/diagnosing-superpowers",
+      "raw_url": "https://raw.githubusercontent.com/obra/superpowers/main/skills/diagnosing-superpowers/SKILL.md",
+      "stars": 346235,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-31",
+      "repo_created": "2025-10-09",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "autoplan",
+      "description": "One plan and one approval before coding a feature: CEO, design, engineering and DX review in a single pass, then a read by another model.",
+      "category": "Meta: Skills & Agent Workflows",
+      "repo": "garrytan/gstack",
+      "path": "autoplan/SKILL.md",
+      "url": "https://github.com/garrytan/gstack/tree/main/autoplan",
+      "raw_url": "https://raw.githubusercontent.com/garrytan/gstack/main/autoplan/SKILL.md",
+      "stars": 146609,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-30",
+      "repo_created": "2026-03-11",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "ci-audit",
+      "description": "Audits GitHub Actions speed, critical path, runner spend, caching, concurrency and VM defaults to explain why CI is slow or expensive.",
+      "category": "DevOps & Cloud",
+      "repo": "garrytan/gstack",
+      "path": "ci-audit/SKILL.md",
+      "url": "https://github.com/garrytan/gstack/tree/main/ci-audit",
+      "raw_url": "https://raw.githubusercontent.com/garrytan/gstack/main/ci-audit/SKILL.md",
+      "stars": 146609,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-30",
+      "repo_created": "2026-03-11",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "make-pdf",
+      "description": "Turns markdown into a polished PDF with one command, instead of hand-rolling ReportLab, WeasyPrint or fpdf code.",
+      "category": "Documents & Office",
+      "repo": "garrytan/gstack",
+      "path": "make-pdf/SKILL.md",
+      "url": "https://github.com/garrytan/gstack/tree/main/make-pdf",
+      "raw_url": "https://raw.githubusercontent.com/garrytan/gstack/main/make-pdf/SKILL.md",
+      "stars": 146609,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-30",
+      "repo_created": "2026-03-11",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "idea-refine",
+      "description": "Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking; stress-tests assumptions before committing to a plan.",
+      "category": "Productivity & Writing",
+      "repo": "addyosmani/agent-skills",
+      "path": "skills/idea-refine/SKILL.md",
+      "url": "https://github.com/addyosmani/agent-skills/tree/main/skills/idea-refine",
+      "raw_url": "https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/idea-refine/SKILL.md",
+      "stars": 127615,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-30",
+      "repo_created": "2026-02-15",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "interview-me",
+      "description": "Interviews the user one question at a time until it is ~95% confident about the real intent behind an underspecified ask.",
+      "category": "Productivity & Writing",
+      "repo": "addyosmani/agent-skills",
+      "path": "skills/interview-me/SKILL.md",
+      "url": "https://github.com/addyosmani/agent-skills/tree/main/skills/interview-me",
+      "raw_url": "https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/interview-me/SKILL.md",
+      "stars": 127615,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-30",
+      "repo_created": "2026-02-15",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "academic-pipeline",
+      "description": "Orchestrates the full academic workflow (research, write, integrity check, two-stage peer review, revise, finalize) across the deep-research, academic-paper and reviewer skills.",
+      "category": "Scientific & Research",
+      "repo": "Imbad0202/academic-research-skills",
+      "path": "academic-pipeline/SKILL.md",
+      "url": "https://github.com/Imbad0202/academic-research-skills/tree/main/academic-pipeline",
+      "raw_url": "https://raw.githubusercontent.com/Imbad0202/academic-research-skills/main/academic-pipeline/SKILL.md",
+      "stars": 62239,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-31",
+      "repo_created": "2026-02-26",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "gke-storage",
+      "description": "Manages GKE storage: PersistentVolumeClaims, PersistentVolumes and Filestore; use when configuring storage or creating PVCs on GKE.",
+      "category": "DevOps & Cloud",
+      "repo": "google/skills",
+      "path": "skills/cloud/gke-storage/SKILL.md",
+      "url": "https://github.com/google/skills/tree/main/skills/cloud/gke-storage",
+      "raw_url": "https://raw.githubusercontent.com/google/skills/main/skills/cloud/gke-storage/SKILL.md",
+      "stars": 28021,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-31",
+      "repo_created": "2026-03-31",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "bigtable-basics",
+      "description": "Provisions Bigtable instances and tables, designs row keys and column families, writes SQL or client-library queries, and diagnoses performance and latency.",
+      "category": "Databases",
+      "repo": "google/skills",
+      "path": "skills/cloud/bigtable-basics/SKILL.md",
+      "url": "https://github.com/google/skills/tree/main/skills/cloud/bigtable-basics",
+      "raw_url": "https://raw.githubusercontent.com/google/skills/main/skills/cloud/bigtable-basics/SKILL.md",
+      "stars": 28021,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-31",
+      "repo_created": "2026-03-31",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "gke-reliability",
+      "description": "Improves GKE workload reliability with PodDisruptionBudgets, liveness/readiness/startup probes and topology spread constraints.",
+      "category": "DevOps & Cloud",
+      "repo": "google/skills",
+      "path": "skills/cloud/gke-reliability/SKILL.md",
+      "url": "https://github.com/google/skills/tree/main/skills/cloud/gke-reliability",
+      "raw_url": "https://raw.githubusercontent.com/google/skills/main/skills/cloud/gke-reliability/SKILL.md",
+      "stars": 28021,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-31",
+      "repo_created": "2026-03-31",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "gemini-agents-api",
+      "description": "Creates, configures, lists, updates and deletes stateful, server-managed Agent resources (files, skills, tools) on Gemini Enterprise Agent Platform.",
+      "category": "AI/ML & LLM Engineering",
+      "repo": "google/skills",
+      "path": "skills/cloud/gemini-agents-api/SKILL.md",
+      "url": "https://github.com/google/skills/tree/main/skills/cloud/gemini-agents-api",
+      "raw_url": "https://raw.githubusercontent.com/google/skills/main/skills/cloud/gemini-agents-api/SKILL.md",
+      "stars": 28021,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-31",
+      "repo_created": "2026-03-31",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "better-colors",
+      "description": "Builds and checks color systems: generates palettes, names semantic tokens, converts between formats and measures contrast.",
+      "category": "Frontend & Design",
+      "repo": "jakubkrehel/skills",
+      "path": "skills/better-colors/SKILL.md",
+      "url": "https://github.com/jakubkrehel/skills/tree/main/skills/better-colors",
+      "raw_url": "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-colors/SKILL.md",
+      "stars": 14800,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-30",
+      "repo_created": "2026-07-10",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "better-layout",
+      "description": "Sets grouping, alignment, reading order and responsive structure so a layout holds up when resized, translated or mirrored.",
+      "category": "Frontend & Design",
+      "repo": "jakubkrehel/skills",
+      "path": "skills/better-layout/SKILL.md",
+      "url": "https://github.com/jakubkrehel/skills/tree/main/skills/better-layout",
+      "raw_url": "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-layout/SKILL.md",
+      "stars": 14800,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-30",
+      "repo_created": "2026-07-10",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "better-motion",
+      "description": "Decides what should animate and builds it with exact duration, easing, scale and distance values, plus recipes for enters, exits, shared layout and drag.",
+      "category": "Frontend & Design",
+      "repo": "jakubkrehel/skills",
+      "path": "skills/better-motion/SKILL.md",
+      "url": "https://github.com/jakubkrehel/skills/tree/main/skills/better-motion",
+      "raw_url": "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-motion/SKILL.md",
+      "stars": 14800,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-30",
+      "repo_created": "2026-07-10",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "mobile-automation",
+      "description": "Controls Android and iOS devices, emulators and simulators via Mobile MCP: launch apps, tap, swipe, type, screenshot and read the accessibility tree.",
+      "category": "Mobile Development",
+      "repo": "mobile-next/mobile-mcp",
+      "path": "skills/mobile-automation/SKILL.md",
+      "url": "https://github.com/mobile-next/mobile-mcp/tree/main/skills/mobile-automation",
+      "raw_url": "https://raw.githubusercontent.com/mobile-next/mobile-mcp/main/skills/mobile-automation/SKILL.md",
+      "stars": 11714,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-30",
+      "repo_created": "2025-03-28",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "hf-jobs",
+      "description": "Runs batch Python (uv scripts) or Docker workloads on Hugging Face Jobs CPUs and GPUs for data processing, evaluation, training, batch inference and scheduled jobs.",
+      "category": "AI/ML & LLM Engineering",
+      "repo": "huggingface/skills",
+      "path": "mcp-skills/review/ptc/hf-jobs/SKILL.md",
+      "url": "https://github.com/huggingface/skills/tree/main/mcp-skills/review/ptc/hf-jobs",
+      "raw_url": "https://raw.githubusercontent.com/huggingface/skills/main/mcp-skills/review/ptc/hf-jobs/SKILL.md",
+      "stars": 11596,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-30",
+      "repo_created": "2025-11-24",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "hf-sandbox",
+      "description": "Provisions and drives stateful, interactive Linux cloud sandboxes (CPU or GPU) on Hugging Face for iterative development, debugging and multi-step experiments.",
+      "category": "AI/ML & LLM Engineering",
+      "repo": "huggingface/skills",
+      "path": "mcp-skills/review/ptc/hf-sandbox/SKILL.md",
+      "url": "https://github.com/huggingface/skills/tree/main/mcp-skills/review/ptc/hf-sandbox",
+      "raw_url": "https://raw.githubusercontent.com/huggingface/skills/main/mcp-skills/review/ptc/hf-sandbox/SKILL.md",
+      "stars": 11596,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-30",
+      "repo_created": "2025-11-24",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "fp-check",
+      "description": "Systematically verifies suspected security bugs and returns a documented TRUE POSITIVE or FALSE POSITIVE verdict for each finding.",
+      "category": "Security",
+      "repo": "trailofbits/skills",
+      "path": "plugins/fp-check/skills/fp-check/SKILL.md",
+      "url": "https://github.com/trailofbits/skills/tree/main/plugins/fp-check/skills/fp-check",
+      "raw_url": "https://raw.githubusercontent.com/trailofbits/skills/main/plugins/fp-check/skills/fp-check/SKILL.md",
+      "stars": 9237,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-30",
+      "repo_created": "2026-01-14",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "trailmark",
+      "description": "Builds and queries multi-language source and binary code graphs for security analysis: blast radius, taint propagation, privilege boundaries, entry points and graph diffs.",
+      "category": "Security",
+      "repo": "trailofbits/skills",
+      "path": "plugins/trailmark/skills/trailmark/SKILL.md",
+      "url": "https://github.com/trailofbits/skills/tree/main/plugins/trailmark/skills/trailmark",
+      "raw_url": "https://raw.githubusercontent.com/trailofbits/skills/main/plugins/trailmark/skills/trailmark/SKILL.md",
+      "stars": 9237,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-30",
+      "repo_created": "2026-01-14",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "cvss-scoring",
+      "description": "Produces CVSS v4.0 vector strings from plain-text vulnerability descriptions by systematically evaluating the base metrics.",
+      "category": "Security",
+      "repo": "trailofbits/skills",
+      "path": "plugins/cvss-scoring/skills/cvss-scoring/SKILL.md",
+      "url": "https://github.com/trailofbits/skills/tree/main/plugins/cvss-scoring/skills/cvss-scoring",
+      "raw_url": "https://raw.githubusercontent.com/trailofbits/skills/main/plugins/cvss-scoring/skills/cvss-scoring/SKILL.md",
+      "stars": 9237,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-30",
+      "repo_created": "2026-01-14",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "dwarf-expert",
+      "description": "Analyzes DWARF debug information in compiled binaries with dwarfdump/llvm-dwarfdump or readelf, and helps write code that parses DWARF.",
+      "category": "Security",
+      "repo": "trailofbits/skills",
+      "path": "plugins/dwarf-expert/skills/dwarf-expert/SKILL.md",
+      "url": "https://github.com/trailofbits/skills/tree/main/plugins/dwarf-expert/skills/dwarf-expert",
+      "raw_url": "https://raw.githubusercontent.com/trailofbits/skills/main/plugins/dwarf-expert/skills/dwarf-expert/SKILL.md",
+      "stars": 9237,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-30",
+      "repo_created": "2026-01-14",
+      "added": "2026-12-31"
     },
     {
       "name": "thejobsapi",
