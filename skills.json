@@ -3,7 +3,7 @@
   "description": "Curated directory of AI agent skills (SKILL.md) for Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and other agents.",
   "repository": "https://github.com/shreeshailaya/awesome-agent-skills",
   "generated": "2027-01-01",
-  "count": 538,
+  "count": 539,
   "categories": [
     {
       "name": "Frontend & Design",
@@ -30,16 +30,16 @@
       "count": 32
     },
     {
+      "name": "Backend & APIs",
+      "count": 27
+    },
+    {
       "name": "Git & Code Review",
       "count": 27
     },
     {
       "name": "Mobile Development",
       "count": 27
-    },
-    {
-      "name": "Backend & APIs",
-      "count": 26
     },
     {
       "name": "Security",
@@ -8207,6 +8207,21 @@
       "last_updated": "2026-12-31",
       "repo_created": "2026-03-06",
       "added": "2027-01-01"
+    },
+    {
+      "name": "thejobsapi",
+      "description": "Search The Jobs API for openings by title, city or remote status. Use for its free US job sample or when the user asks to search with their connected account.",
+      "category": "Backend & APIs",
+      "repo": "thejobsapi/skills",
+      "path": "skills/thejobsapi/SKILL.md",
+      "url": "https://github.com/thejobsapi/skills/tree/main/skills/thejobsapi",
+      "raw_url": "https://raw.githubusercontent.com/thejobsapi/skills/main/skills/thejobsapi/SKILL.md",
+      "stars": 0,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-30",
+      "repo_created": "2026-12-24",
+      "added": "2026-12-30"
     }
   ]
 }

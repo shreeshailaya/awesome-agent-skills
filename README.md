@@ -1,13 +1,13 @@
 # Awesome Agent Skills
 
-[![Skills](https://img.shields.io/badge/skills-538-blue)](skills.json)
+[![Skills](https://img.shields.io/badge/skills-539-blue)](skills.json)
 [![Last updated](https://img.shields.io/badge/last%20updated-2027-01-01-green)](skills.json)
 [![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 [![Validate](https://github.com/shreeshailaya/awesome-agent-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/shreeshailaya/awesome-agent-skills/actions/workflows/validate.yml)
 
-> A curated directory of the best **AI agent skills** — the `SKILL.md` format — for **Claude Code**, **OpenAI Codex**, **Cursor**, **Gemini CLI**, **GitHub Copilot**, OpenCode and other coding agents. 538 skills from 134 repositories, sorted into 16 categories, with a machine-readable index ([skills.json](skills.json)) and a built-in skill ([SKILL.md](SKILL.md)) that lets an AI find the right skill for a task.
+> A curated directory of the best **AI agent skills** — the `SKILL.md` format — for **Claude Code**, **OpenAI Codex**, **Cursor**, **Gemini CLI**, **GitHub Copilot**, OpenCode and other coding agents. 539 skills from 135 repositories, sorted into 16 categories, with a machine-readable index ([skills.json](skills.json)) and a built-in skill ([SKILL.md](SKILL.md)) that lets an AI find the right skill for a task.
 
-**538 skills** · **134 source repositories** · **257 official** / **281 community** · Last updated **2027-01-01**
+**539 skills** · **135 source repositories** · **258 official** / **281 community** · Last updated **2027-01-01**
 
 ## What are agent skills?
 
@@ -53,9 +53,9 @@ curl -fsSL https://raw.githubusercontent.com/shreeshailaya/awesome-agent-skills/
 - [Meta: Skills & Agent Workflows](#meta-skills--agent-workflows) (43)
 - [DevOps & Cloud](#devops--cloud) (38)
 - [AI/ML & LLM Engineering](#aiml--llm-engineering) (32)
+- [Backend & APIs](#backend--apis) (27)
 - [Git & Code Review](#git--code-review) (27)
 - [Mobile Development](#mobile-development) (27)
-- [Backend & APIs](#backend--apis) (26)
 - [Security](#security) (26)
 - [Documents & Office](#documents--office) (25)
 - [Marketing & SEO](#marketing--seo) (24)
@@ -424,6 +424,40 @@ _No newly launched skills in the latest update._
 
 [Back to contents](#contents)
 
+## Backend & APIs
+
+| Skill | Description | Source | Official |
+| --- | --- | --- | :---: |
+| [api-and-interface-design](https://github.com/addyosmani/agent-skills/tree/main/skills/api-and-interface-design) | Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) ⭐ 126.7k |  |
+| [aspnet-core](https://github.com/openai/skills/tree/main/skills/.curated/aspnet-core) | Build, review, refactor, or architect ASP.NET Core web applications using current official guidance for .NET web development. | [openai/skills](https://github.com/openai/skills) ⭐ 30.8k | ✅ |
+| [cli-creator](https://github.com/openai/skills/tree/main/skills/.curated/cli-creator) | Build a composable CLI for Codex from API docs, an OpenAPI spec, existing curl examples, an SDK, a web app, an admin tool, or a local script. | [openai/skills](https://github.com/openai/skills) ⭐ 30.8k | ✅ |
+| [codebase-design](https://github.com/mattpocock/skills/tree/main/skills/engineering/codebase-design) | Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when… | [mattpocock/skills](https://github.com/mattpocock/skills) ⭐ 357.1k |  |
+| [csharp-refactoring](https://github.com/dotnet/skills/tree/main/plugins/dotnet/skills/csharp-refactoring) | Safely refactor C#/.NET code (rename, move, extract, inline, modernize) without changing behavior. | [dotnet/skills](https://github.com/dotnet/skills) ⭐ 6.7k | ✅ |
+| [deprecation-and-migration](https://github.com/addyosmani/agent-skills/tree/main/skills/deprecation-and-migration) | Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to another. | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) ⭐ 126.7k |  |
+| [fastify-best-practices](https://github.com/mcollina/skills/tree/main/skills/fastify) | Guides development of Fastify Node.js backend servers and REST APIs using TypeScript or JavaScript. | [mcollina/skills](https://github.com/mcollina/skills) ⭐ 2k |  |
+| [golang-code-style](https://github.com/samber/cc-skills-golang/tree/main/skills/golang-code-style) | Golang code style conventions — line length and breaking, variable declarations, control flow clarity, when comments help vs hurt. | [samber/cc-skills-golang](https://github.com/samber/cc-skills-golang) ⭐ 4.2k |  |
+| [golang-concurrency](https://github.com/samber/cc-skills-golang/tree/main/skills/golang-concurrency) | Golang concurrency design — goroutine lifecycle and leak prevention, channels and select, channel ownership and direction, sync.Mutex/RWMutex/sync.Map/sync.Once/atomics, errgroup, singleflight, worker pools, and… | [samber/cc-skills-golang](https://github.com/samber/cc-skills-golang) ⭐ 4.2k |  |
+| [golang-error-handling](https://github.com/samber/cc-skills-golang/tree/main/skills/golang-error-handling) | Idiomatic Golang error handling — creation, wrapping with %w, errors.Is/As, errors.Join, custom error types, sentinel errors, panic/recover, the single handling rule, structured logging with slog, HTTP request logging… | [samber/cc-skills-golang](https://github.com/samber/cc-skills-golang) ⭐ 4.2k |  |
+| [golang-project-layout](https://github.com/samber/cc-skills-golang/tree/main/skills/golang-project-layout) | Golang project layout and workspace setup — cmd/internal/pkg directory conventions, module and package naming, go.work workspaces, and essential configuration files. | [samber/cc-skills-golang](https://github.com/samber/cc-skills-golang) ⭐ 4.2k |  |
+| [implement](https://github.com/mattpocock/skills/tree/main/skills/engineering/implement) | Implement a piece of work based on a spec or set of tickets. | [mattpocock/skills](https://github.com/mattpocock/skills) ⭐ 357.1k |  |
+| [improve-codebase-architecture](https://github.com/mattpocock/skills/tree/main/skills/engineering/improve-codebase-architecture) | Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick. | [mattpocock/skills](https://github.com/mattpocock/skills) ⭐ 357.1k |  |
+| [msbuild](https://github.com/dotnet/skills/tree/main/plugins/dotnet/skills/msbuild) | Troubleshoot and author MSBuild build infrastructure: failing builds, restores, binlogs, and build performance. | [dotnet/skills](https://github.com/dotnet/skills) ⭐ 6.7k | ✅ |
+| [n8n-code-javascript](https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-code-javascript) | Write, review, or debug JavaScript in an n8n Code node. Use when a Code node is already in the workflow (editing it, fixing an error, choosing its mode, making it faster), or when a new one is justified: no native node… | [czlonkowski/n8n-skills](https://github.com/czlonkowski/n8n-skills) ⭐ 6.9k |  |
+| [n8n-mcp-tools-expert](https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-mcp-tools-expert) | Expert guide for using n8n-mcp MCP tools effectively. Use when searching for nodes, validating configurations, accessing templates, managing workflows, organizing workflows into folders, managing credentials, auditing… | [czlonkowski/n8n-skills](https://github.com/czlonkowski/n8n-skills) ⭐ 6.9k |  |
+| [n8n-workflow-patterns](https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-workflow-patterns) | Proven workflow architectural patterns from real n8n workflows. | [czlonkowski/n8n-skills](https://github.com/czlonkowski/n8n-skills) ⭐ 6.9k |  |
+| [nodejs-core](https://github.com/mcollina/skills/tree/main/skills/nodejs-core) | Contributes to and debugs Node.js core, including nodejs/node commit and PR tone, contribution workflows, native crashes, V8 performance, node-gyp builds, N-API bindings, and libuv issues. | [mcollina/skills](https://github.com/mcollina/skills) ⭐ 2k |  |
+| [performance-optimization](https://github.com/addyosmani/agent-skills/tree/main/skills/performance-optimization) | Optimizes application performance across frontend, backend, queries, and databases. | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) ⭐ 126.7k |  |
+| [rust-anything](https://github.com/erkamyaman/rust-anything/tree/main/skills/rust-anything) | Port or migrate TypeScript, Python, C, Go, Java and other languages to Rust with the rust-anything CLI or MCP tools. | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) ⭐ 18.6k |  |
+| [stripe-apps](https://github.com/stripe/ai/tree/main/skills/stripe-apps) | Build, modify, or review Stripe Apps and extensions using the relevant documentation and reference guides. | [stripe/ai](https://github.com/stripe/ai) ⭐ 2.2k | ✅ |
+| [stripe-best-practices](https://github.com/stripe/ai/tree/main/skills/stripe-best-practices) | Guides Stripe integration decisions across development and test environment planning (separate sandboxes vs the shared test mode sandbox), API selection (Checkout Sessions versus PaymentIntents), Connect platform setup… | [stripe/ai](https://github.com/stripe/ai) ⭐ 2.2k | ✅ |
+| [stripe-docs](https://github.com/stripe/ai/tree/main/skills/stripe-docs) | Use when the user or agent needs to read, search, or look up Stripe documentation or API reference. Prefer this over curl or WebFetch for any docs.stripe.com content. Use to fetch gated documentation. | [stripe/ai](https://github.com/stripe/ai) ⭐ 2.2k | ✅ |
+| [stripe-implementation-planner](https://github.com/stripe/ai/tree/main/skills/stripe-implementation-planner) | Plans Stripe product selection and integration architecture for an initial Stripe setup or a material expansion of an existing setup. | [stripe/ai](https://github.com/stripe/ai) ⭐ 2.2k | ✅ |
+| [thejobsapi](https://github.com/thejobsapi/skills/tree/main/skills/thejobsapi) | Search The Jobs API for openings by title, city or remote status. Use for its free US job sample or when the user asks to search with their connected account. | [thejobsapi/skills](https://github.com/thejobsapi/skills) ⭐ 0 | ✅ |
+| [typescript-magician](https://github.com/mcollina/skills/tree/main/skills/typescript-magician) | Designs complex generic types, refactors any types to strict alternatives, creates type guards and utility types, and resolves TypeScript compiler errors. | [mcollina/skills](https://github.com/mcollina/skills) ⭐ 2k |  |
+| [wp-rest-api](https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-rest-api) | Use when building, extending, or debugging WordPress REST API endpoints/routes: register_rest_route, WP_REST_Controller/controller classes, schema/argument validation, permission_callback/authentication, response… | [WordPress/agent-skills](https://github.com/WordPress/agent-skills) ⭐ 2.5k | ✅ |
+
+[Back to contents](#contents)
+
 ## Git & Code Review
 
 | Skill | Description | Source | Official |
@@ -489,39 +523,6 @@ _No newly launched skills in the latest update._
 | [swiftui-ui-patterns](https://github.com/Dimillian/Skills/tree/main/swiftui-ui-patterns) | Best practices and example-driven guidance for building SwiftUI views and components, including navigation hierarchies, custom view modifiers, and responsive layouts with stacks and grids. | [Dimillian/Skills](https://github.com/Dimillian/Skills) ⭐ 4.1k |  |
 | [upgrading-react-native](https://github.com/callstackincubator/agent-skills/tree/main/skills/upgrading-react-native) | Upgrades React Native apps to newer versions by applying rn-diff-purge template diffs, updating package.json dependencies, migrating native iOS and Android configuration, resolving CocoaPods and Gradle changes, and… | [callstackincubator/agent-skills](https://github.com/callstackincubator/agent-skills) ⭐ 1.8k | ✅ |
 | [vercel-react-native-skills](https://github.com/vercel-labs/agent-skills/tree/main/skills/react-native-skills) | React Native and Expo best practices for building performant mobile apps. Use when building React Native components, optimizing list performance, implementing animations, or working with native modules. | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) ⭐ 36.3k | ✅ |
-
-[Back to contents](#contents)
-
-## Backend & APIs
-
-| Skill | Description | Source | Official |
-| --- | --- | --- | :---: |
-| [api-and-interface-design](https://github.com/addyosmani/agent-skills/tree/main/skills/api-and-interface-design) | Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) ⭐ 126.7k |  |
-| [aspnet-core](https://github.com/openai/skills/tree/main/skills/.curated/aspnet-core) | Build, review, refactor, or architect ASP.NET Core web applications using current official guidance for .NET web development. | [openai/skills](https://github.com/openai/skills) ⭐ 30.8k | ✅ |
-| [cli-creator](https://github.com/openai/skills/tree/main/skills/.curated/cli-creator) | Build a composable CLI for Codex from API docs, an OpenAPI spec, existing curl examples, an SDK, a web app, an admin tool, or a local script. | [openai/skills](https://github.com/openai/skills) ⭐ 30.8k | ✅ |
-| [codebase-design](https://github.com/mattpocock/skills/tree/main/skills/engineering/codebase-design) | Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when… | [mattpocock/skills](https://github.com/mattpocock/skills) ⭐ 357.1k |  |
-| [csharp-refactoring](https://github.com/dotnet/skills/tree/main/plugins/dotnet/skills/csharp-refactoring) | Safely refactor C#/.NET code (rename, move, extract, inline, modernize) without changing behavior. | [dotnet/skills](https://github.com/dotnet/skills) ⭐ 6.7k | ✅ |
-| [deprecation-and-migration](https://github.com/addyosmani/agent-skills/tree/main/skills/deprecation-and-migration) | Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to another. | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) ⭐ 126.7k |  |
-| [fastify-best-practices](https://github.com/mcollina/skills/tree/main/skills/fastify) | Guides development of Fastify Node.js backend servers and REST APIs using TypeScript or JavaScript. | [mcollina/skills](https://github.com/mcollina/skills) ⭐ 2k |  |
-| [golang-code-style](https://github.com/samber/cc-skills-golang/tree/main/skills/golang-code-style) | Golang code style conventions — line length and breaking, variable declarations, control flow clarity, when comments help vs hurt. | [samber/cc-skills-golang](https://github.com/samber/cc-skills-golang) ⭐ 4.2k |  |
-| [golang-concurrency](https://github.com/samber/cc-skills-golang/tree/main/skills/golang-concurrency) | Golang concurrency design — goroutine lifecycle and leak prevention, channels and select, channel ownership and direction, sync.Mutex/RWMutex/sync.Map/sync.Once/atomics, errgroup, singleflight, worker pools, and… | [samber/cc-skills-golang](https://github.com/samber/cc-skills-golang) ⭐ 4.2k |  |
-| [golang-error-handling](https://github.com/samber/cc-skills-golang/tree/main/skills/golang-error-handling) | Idiomatic Golang error handling — creation, wrapping with %w, errors.Is/As, errors.Join, custom error types, sentinel errors, panic/recover, the single handling rule, structured logging with slog, HTTP request logging… | [samber/cc-skills-golang](https://github.com/samber/cc-skills-golang) ⭐ 4.2k |  |
-| [golang-project-layout](https://github.com/samber/cc-skills-golang/tree/main/skills/golang-project-layout) | Golang project layout and workspace setup — cmd/internal/pkg directory conventions, module and package naming, go.work workspaces, and essential configuration files. | [samber/cc-skills-golang](https://github.com/samber/cc-skills-golang) ⭐ 4.2k |  |
-| [implement](https://github.com/mattpocock/skills/tree/main/skills/engineering/implement) | Implement a piece of work based on a spec or set of tickets. | [mattpocock/skills](https://github.com/mattpocock/skills) ⭐ 357.1k |  |
-| [improve-codebase-architecture](https://github.com/mattpocock/skills/tree/main/skills/engineering/improve-codebase-architecture) | Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick. | [mattpocock/skills](https://github.com/mattpocock/skills) ⭐ 357.1k |  |
-| [msbuild](https://github.com/dotnet/skills/tree/main/plugins/dotnet/skills/msbuild) | Troubleshoot and author MSBuild build infrastructure: failing builds, restores, binlogs, and build performance. | [dotnet/skills](https://github.com/dotnet/skills) ⭐ 6.7k | ✅ |
-| [n8n-code-javascript](https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-code-javascript) | Write, review, or debug JavaScript in an n8n Code node. Use when a Code node is already in the workflow (editing it, fixing an error, choosing its mode, making it faster), or when a new one is justified: no native node… | [czlonkowski/n8n-skills](https://github.com/czlonkowski/n8n-skills) ⭐ 6.9k |  |
-| [n8n-mcp-tools-expert](https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-mcp-tools-expert) | Expert guide for using n8n-mcp MCP tools effectively. Use when searching for nodes, validating configurations, accessing templates, managing workflows, organizing workflows into folders, managing credentials, auditing… | [czlonkowski/n8n-skills](https://github.com/czlonkowski/n8n-skills) ⭐ 6.9k |  |
-| [n8n-workflow-patterns](https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-workflow-patterns) | Proven workflow architectural patterns from real n8n workflows. | [czlonkowski/n8n-skills](https://github.com/czlonkowski/n8n-skills) ⭐ 6.9k |  |
-| [nodejs-core](https://github.com/mcollina/skills/tree/main/skills/nodejs-core) | Contributes to and debugs Node.js core, including nodejs/node commit and PR tone, contribution workflows, native crashes, V8 performance, node-gyp builds, N-API bindings, and libuv issues. | [mcollina/skills](https://github.com/mcollina/skills) ⭐ 2k |  |
-| [performance-optimization](https://github.com/addyosmani/agent-skills/tree/main/skills/performance-optimization) | Optimizes application performance across frontend, backend, queries, and databases. | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) ⭐ 126.7k |  |
-| [rust-anything](https://github.com/erkamyaman/rust-anything/tree/main/skills/rust-anything) | Port or migrate TypeScript, Python, C, Go, Java and other languages to Rust with the rust-anything CLI or MCP tools. | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) ⭐ 18.6k |  |
-| [stripe-apps](https://github.com/stripe/ai/tree/main/skills/stripe-apps) | Build, modify, or review Stripe Apps and extensions using the relevant documentation and reference guides. | [stripe/ai](https://github.com/stripe/ai) ⭐ 2.2k | ✅ |
-| [stripe-best-practices](https://github.com/stripe/ai/tree/main/skills/stripe-best-practices) | Guides Stripe integration decisions across development and test environment planning (separate sandboxes vs the shared test mode sandbox), API selection (Checkout Sessions versus PaymentIntents), Connect platform setup… | [stripe/ai](https://github.com/stripe/ai) ⭐ 2.2k | ✅ |
-| [stripe-docs](https://github.com/stripe/ai/tree/main/skills/stripe-docs) | Use when the user or agent needs to read, search, or look up Stripe documentation or API reference. Prefer this over curl or WebFetch for any docs.stripe.com content. Use to fetch gated documentation. | [stripe/ai](https://github.com/stripe/ai) ⭐ 2.2k | ✅ |
-| [stripe-implementation-planner](https://github.com/stripe/ai/tree/main/skills/stripe-implementation-planner) | Plans Stripe product selection and integration architecture for an initial Stripe setup or a material expansion of an existing setup. | [stripe/ai](https://github.com/stripe/ai) ⭐ 2.2k | ✅ |
-| [typescript-magician](https://github.com/mcollina/skills/tree/main/skills/typescript-magician) | Designs complex generic types, refactors any types to strict alternatives, creates type guards and utility types, and resolves TypeScript compiler errors. | [mcollina/skills](https://github.com/mcollina/skills) ⭐ 2k |  |
-| [wp-rest-api](https://github.com/WordPress/agent-skills/tree/trunk/skills/wp-rest-api) | Use when building, extending, or debugging WordPress REST API endpoints/routes: register_rest_route, WP_REST_Controller/controller classes, schema/argument validation, permission_callback/authentication, response… | [WordPress/agent-skills](https://github.com/WordPress/agent-skills) ⭐ 2.5k | ✅ |
 
 [Back to contents](#contents)
 
