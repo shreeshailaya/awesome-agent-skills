@@ -2,32 +2,36 @@
   "name": "Awesome Agent Skills",
   "description": "Curated directory of AI agent skills (SKILL.md) for Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and other agents.",
   "repository": "https://github.com/shreeshailaya/awesome-agent-skills",
-  "generated": "2026-12-30",
-  "count": 525,
+  "generated": "2027-01-01",
+  "count": 538,
   "categories": [
     {
       "name": "Frontend & Design",
-      "count": 83
+      "count": 84
     },
     {
       "name": "Productivity & Writing",
-      "count": 66
+      "count": 68
     },
     {
       "name": "Media (Video, Image & Audio)",
-      "count": 42
+      "count": 45
     },
     {
       "name": "Meta: Skills & Agent Workflows",
-      "count": 42
+      "count": 43
     },
     {
       "name": "DevOps & Cloud",
-      "count": 35
+      "count": 38
     },
     {
       "name": "AI/ML & LLM Engineering",
       "count": 32
+    },
+    {
+      "name": "Git & Code Review",
+      "count": 27
     },
     {
       "name": "Mobile Development",
@@ -38,16 +42,16 @@
       "count": 26
     },
     {
+      "name": "Security",
+      "count": 26
+    },
+    {
       "name": "Documents & Office",
       "count": 25
     },
     {
-      "name": "Git & Code Review",
-      "count": 26
-    },
-    {
       "name": "Marketing & SEO",
-      "count": 23
+      "count": 24
     },
     {
       "name": "Testing & QA",
@@ -56,10 +60,6 @@
     {
       "name": "Scientific & Research",
       "count": 20
-    },
-    {
-      "name": "Security",
-      "count": 25
     },
     {
       "name": "Databases",
@@ -8012,6 +8012,201 @@
       "last_updated": "2026-12-30",
       "repo_created": "2026-01-14",
       "added": "2026-12-31"
+    },
+    {
+      "name": "gke-cost-analysis",
+      "description": "Answers questions about GKE cluster and workload costs using BigQuery billing exports, cost allocation data and live utilization metrics.",
+      "category": "DevOps & Cloud",
+      "repo": "google/skills",
+      "path": "skills/cloud/gke-cost-analysis/SKILL.md",
+      "url": "https://github.com/google/skills/tree/main/skills/cloud/gke-cost-analysis",
+      "raw_url": "https://raw.githubusercontent.com/google/skills/main/skills/cloud/gke-cost-analysis/SKILL.md",
+      "stars": 28042,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-31",
+      "repo_created": "2026-03-31",
+      "added": "2027-01-01"
+    },
+    {
+      "name": "gke-productionize",
+      "description": "Runs production readiness reviews for GKE clusters and workloads across scalability, security, reliability, observability, backup/DR and cost.",
+      "category": "DevOps & Cloud",
+      "repo": "google/skills",
+      "path": "skills/cloud/gke-productionize/SKILL.md",
+      "url": "https://github.com/google/skills/tree/main/skills/cloud/gke-productionize",
+      "raw_url": "https://raw.githubusercontent.com/google/skills/main/skills/cloud/gke-productionize/SKILL.md",
+      "stars": 28042,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-31",
+      "repo_created": "2026-03-31",
+      "added": "2027-01-01"
+    },
+    {
+      "name": "dpop-adoption",
+      "description": "Implements and debugs OAuth 2.0 DPoP (RFC 9449) sender-constrained refresh tokens for WebCrypto, Node.js and browsers with Google OAuth.",
+      "category": "Security",
+      "repo": "google/skills",
+      "path": "skills/identity/dpop-adoption/SKILL.md",
+      "url": "https://github.com/google/skills/tree/main/skills/identity/dpop-adoption",
+      "raw_url": "https://raw.githubusercontent.com/google/skills/main/skills/identity/dpop-adoption/SKILL.md",
+      "stars": 28042,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-31",
+      "repo_created": "2026-03-31",
+      "added": "2027-01-01"
+    },
+    {
+      "name": "microsoft-docs",
+      "description": "Answers how Microsoft technologies (Azure, .NET, M365, Windows, Power Platform) work by querying official Microsoft Learn documentation.",
+      "category": "DevOps & Cloud",
+      "repo": "microsoft/skills",
+      "path": ".github/skills/microsoft-docs/SKILL.md",
+      "url": "https://github.com/microsoft/skills/tree/main/.github/skills/microsoft-docs",
+      "raw_url": "https://raw.githubusercontent.com/microsoft/skills/main/.github/skills/microsoft-docs/SKILL.md",
+      "stars": 3402,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-31",
+      "repo_created": "2026-01-16",
+      "added": "2027-01-01"
+    },
+    {
+      "name": "continual-learning",
+      "description": "Guide for adding continual learning to AI coding agents: hooks, memory scoping and reflection patterns.",
+      "category": "Meta: Skills & Agent Workflows",
+      "repo": "microsoft/skills",
+      "path": ".github/skills/continual-learning/SKILL.md",
+      "url": "https://github.com/microsoft/skills/tree/main/.github/skills/continual-learning",
+      "raw_url": "https://raw.githubusercontent.com/microsoft/skills/main/.github/skills/continual-learning/SKILL.md",
+      "stars": 3402,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-31",
+      "repo_created": "2026-01-16",
+      "added": "2027-01-01"
+    },
+    {
+      "name": "github-issue-creator",
+      "description": "Turns raw notes, error logs, dictation or screenshots into crisp, structured GitHub-flavored markdown issue reports.",
+      "category": "Git & Code Review",
+      "repo": "microsoft/skills",
+      "path": ".github/skills/github-issue-creator/SKILL.md",
+      "url": "https://github.com/microsoft/skills/tree/main/.github/skills/github-issue-creator",
+      "raw_url": "https://raw.githubusercontent.com/microsoft/skills/main/.github/skills/github-issue-creator/SKILL.md",
+      "stars": 3402,
+      "official": true,
+      "agents": [],
+      "last_updated": "2026-12-31",
+      "repo_created": "2026-01-16",
+      "added": "2027-01-01"
+    },
+    {
+      "name": "generate2dsprite",
+      "description": "Makes game-ready 2D characters, creatures, props, icons and FX as sprite sheets or animations and exports frames for Aseprite or Godot.",
+      "category": "Media (Video, Image & Audio)",
+      "repo": "0x0funky/agent-sprite-forge",
+      "path": "skills/generate2dsprite/SKILL.md",
+      "url": "https://github.com/0x0funky/agent-sprite-forge/tree/main/skills/generate2dsprite",
+      "raw_url": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/skills/generate2dsprite/SKILL.md",
+      "stars": 16095,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-31",
+      "repo_created": "2026-04-23",
+      "added": "2027-01-01"
+    },
+    {
+      "name": "directing-stickman-videos",
+      "description": "Turns topics, notes or scripts into finished 2D stickman and whiteboard explainer videos across 25 styles, rendered locally via FFmpeg.",
+      "category": "Media (Video, Image & Audio)",
+      "repo": "doorlessai/stickman-video-director",
+      "path": "skills/directing-stickman-videos/SKILL.md",
+      "url": "https://github.com/doorlessai/stickman-video-director/tree/main/skills/directing-stickman-videos",
+      "raw_url": "https://raw.githubusercontent.com/doorlessai/stickman-video-director/main/skills/directing-stickman-videos/SKILL.md",
+      "stars": 15890,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-31",
+      "repo_created": "2026-08-03",
+      "added": "2027-01-01"
+    },
+    {
+      "name": "geo-audit",
+      "description": "Full website GEO+SEO audit with parallel subagents covering AI citability, technical setup, content and schema, producing a 0-100 GEO score and action plan.",
+      "category": "Marketing & SEO",
+      "repo": "zubair-trabzada/geo-seo-claude",
+      "path": "skills/geo-audit/SKILL.md",
+      "url": "https://github.com/zubair-trabzada/geo-seo-claude/tree/main/skills/geo-audit",
+      "raw_url": "https://raw.githubusercontent.com/zubair-trabzada/geo-seo-claude/main/skills/geo-audit/SKILL.md",
+      "stars": 12631,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-31",
+      "repo_created": "2026-02-18",
+      "added": "2027-01-01"
+    },
+    {
+      "name": "hyperframes-registry",
+      "description": "Installs about 450 ready-made HyperFrames blocks (transitions, overlays, titles, kinetic type, captions, charts, 3D, camera moves) as editable source.",
+      "category": "Media (Video, Image & Audio)",
+      "repo": "heygen-com/hyperframes",
+      "path": "skills/hyperframes-registry/SKILL.md",
+      "url": "https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes-registry",
+      "raw_url": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/skills/hyperframes-registry/SKILL.md",
+      "stars": 117695,
+      "official": false,
+      "agents": [],
+      "last_updated": "2027-01-01",
+      "repo_created": "2026-03-10",
+      "added": "2027-01-01"
+    },
+    {
+      "name": "diagram",
+      "description": "Turns plain English or mermaid into a diagram triplet: source, editable .excalidraw file, and rendered SVG + PNG.",
+      "category": "Productivity & Writing",
+      "repo": "garrytan/gstack",
+      "path": "diagram/SKILL.md",
+      "url": "https://github.com/garrytan/gstack/tree/main/diagram",
+      "raw_url": "https://raw.githubusercontent.com/garrytan/gstack/main/diagram/SKILL.md",
+      "stars": 146716,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-31",
+      "repo_created": "2026-03-11",
+      "added": "2027-01-01"
+    },
+    {
+      "name": "make-interfaces-feel-better",
+      "description": "Polishes interfaces that feel off: visual details, interaction feedback, typography, icons, surfaces and motion, or a full UI polish review.",
+      "category": "Frontend & Design",
+      "repo": "jakubkrehel/make-interfaces-feel-better",
+      "path": "skills/make-interfaces-feel-better/SKILL.md",
+      "url": "https://github.com/jakubkrehel/make-interfaces-feel-better/tree/main/skills/make-interfaces-feel-better",
+      "raw_url": "https://raw.githubusercontent.com/jakubkrehel/make-interfaces-feel-better/main/skills/make-interfaces-feel-better/SKILL.md",
+      "stars": 4744,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-31",
+      "repo_created": "2026-03-13",
+      "added": "2027-01-01"
+    },
+    {
+      "name": "ai-writing-detector",
+      "description": "Detect-only scan that flags and scores AI-writing patterns in text without rewriting it, optionally via a deterministic local Node detector.",
+      "category": "Productivity & Writing",
+      "repo": "conorbronsdon/avoid-ai-writing",
+      "path": "skills/ai-writing-detector/SKILL.md",
+      "url": "https://github.com/conorbronsdon/avoid-ai-writing/tree/main/skills/ai-writing-detector",
+      "raw_url": "https://raw.githubusercontent.com/conorbronsdon/avoid-ai-writing/main/skills/ai-writing-detector/SKILL.md",
+      "stars": 7136,
+      "official": false,
+      "agents": [],
+      "last_updated": "2026-12-31",
+      "repo_created": "2026-03-06",
+      "added": "2027-01-01"
     }
   ]
 }
